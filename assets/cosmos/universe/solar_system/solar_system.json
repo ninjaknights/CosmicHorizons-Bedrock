@@ -1,0 +1,14 @@
+{
+  "name": "Solar System",
+  "type": "PRE",
+  "dimension": {
+    "id": "cosmos:solar_system",
+    "gravity": 0.0
+  },
+  "skybox": {
+    "type": "GEN",
+    "class": "CLASSIC",
+    "seed": 0
+  },
+  "light_color": [1.2,1.1,0.8321]
+}

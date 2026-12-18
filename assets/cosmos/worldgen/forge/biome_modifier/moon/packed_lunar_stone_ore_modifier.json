@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:moon/has_packed_lunar_stone_ore",
+  "features": "cosmos:moon/packed_lunar_stone_ore_placed",
+  "step": "underground_ores"
+}

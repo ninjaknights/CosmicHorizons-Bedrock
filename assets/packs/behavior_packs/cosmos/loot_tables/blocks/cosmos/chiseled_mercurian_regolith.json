@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "cosmos:chiseled_mercurian_regolith",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

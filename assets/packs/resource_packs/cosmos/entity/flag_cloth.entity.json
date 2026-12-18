@@ -1,0 +1,77 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "cosmos:flag_cloth",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "white": "textures/entity/cosmos/flag_cloth_white",
+        "orange": "textures/entity/cosmos/flag_cloth_orange",
+        "magenta": "textures/entity/cosmos/flag_cloth_magenta",
+        "light_blue": "textures/entity/cosmos/flag_cloth_light_blue",
+        "yellow": "textures/entity/cosmos/flag_cloth_yellow",
+        "lime": "textures/entity/cosmos/flag_cloth_lime",
+        "pink": "textures/entity/cosmos/flag_cloth_pink",
+        "gray": "textures/entity/cosmos/flag_cloth_gray",
+        "light_gray": "textures/entity/cosmos/flag_cloth_light_gray",
+        "cyan": "textures/entity/cosmos/flag_cloth_cyan",
+        "purple": "textures/entity/cosmos/flag_cloth_purple",
+        "blue": "textures/entity/cosmos/flag_cloth_blue",
+        "brown": "textures/entity/cosmos/flag_cloth_brown",
+        "green": "textures/entity/cosmos/flag_cloth_green",
+        "red": "textures/entity/cosmos/flag_cloth_red",
+        "black": "textures/entity/cosmos/flag_cloth_black"
+      },
+      "geometry": {
+        "default": "geometry.cosmos.flag_cloth"
+      },
+      "scripts": {
+        "pre_animation": [
+          "v.s = q.life_time;",
+          "v.mv = q.mark_variant;",
+          "v.side = v.mv >= 16;",
+          "v.alpha = v.side ? (v.mv == 16 ? 0 : (v.mv == 17 ? 180 : (v.mv == 18 ? 90 : -90))) : v.mv * 22.5;",
+          "v.tilt = v.side ? -90 : 0;",
+          "v.level = math.floor(q.skin_id / 16);",
+          "v.wind = v.level >= 3 ? 1 : v.level * 0.25;",
+          "v.seed = math.mod(q.skin_id, 16) * 1.7;",
+          "v.x = q.position(0);",
+          "v.z = q.position(2);",
+          "v.dir = 0.9 * math.sin((v.s * 0.11 + v.x * 0.021) * 57.29578) + 0.6 * math.sin((v.s * 0.047 + v.z * 0.033 + 1.3) * 57.29578) + 0.4;",
+          "v.gust = math.clamp(0.55 + 0.3 * math.sin((v.s * 0.31 + v.x * 0.13 + v.z * 0.09) * 57.29578) + 0.2 * math.sin((v.s * 0.73 + v.x * 0.05 - v.z * 0.11) * 57.29578), 0.05, 1.2);",
+          "v.belly = v.side ? 0 : 0.6 * v.wind * v.gust * (math.sin(v.dir * 57.29578) * math.cos(v.alpha) - math.cos(v.dir * 57.29578) * math.sin(v.alpha));",
+          "v.amp = 0.55 + 0.8 * v.wind * v.gust;",
+          "v.kick = 2.5 * math.sin(v.s * 243.5) * math.exp(v.s * -0.45);",
+          "v.d0 = 0.00000 * (v.amp * (math.sin((v.s * 4 - 0.00000 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 0.00000 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.00000 * v.kick;",
+          "v.d1 = 0.06699 * (v.amp * (math.sin((v.s * 4 - 0.90250 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 1.66250 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.12500 * v.kick;",
+          "v.d2 = 0.16494 * (v.amp * (math.sin((v.s * 4 - 1.80500 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 3.32500 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.25000 * v.kick;",
+          "v.d3 = 0.27941 * (v.amp * (math.sin((v.s * 4 - 2.70750 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 4.98750 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.37500 * v.kick;",
+          "v.d4 = 0.40613 * (v.amp * (math.sin((v.s * 4 - 3.61000 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 6.65000 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.50000 * v.kick;",
+          "v.d5 = 0.54281 * (v.amp * (math.sin((v.s * 4 - 4.51250 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 8.31250 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.62500 * v.kick;",
+          "v.d6 = 0.68799 * (v.amp * (math.sin((v.s * 4 - 5.41500 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 9.97500 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.75000 * v.kick;",
+          "v.d7 = 0.84064 * (v.amp * (math.sin((v.s * 4 - 6.31750 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 11.63750 + v.seed * 2.1) * 57.29578)) + v.belly) + 0.87500 * v.kick;",
+          "v.d8 = 1.00000 * (v.amp * (math.sin((v.s * 4 - 7.22000 + v.seed) * 57.29578) + 0.25 * math.sin((v.s * 6.5 - 13.30000 + v.seed * 2.1) * 57.29578)) + v.belly) + 1.00000 * v.kick;",
+          "v.g0 = math.atan2(v.d1 - v.d0, 2);",
+          "v.g1 = math.atan2(v.d2 - v.d1, 2);",
+          "v.g2 = math.atan2(v.d3 - v.d2, 2);",
+          "v.g3 = math.atan2(v.d4 - v.d3, 2);",
+          "v.g4 = math.atan2(v.d5 - v.d4, 2);",
+          "v.g5 = math.atan2(v.d6 - v.d5, 2);",
+          "v.g6 = math.atan2(v.d7 - v.d6, 2);",
+          "v.g7 = math.atan2(v.d8 - v.d7, 2);"
+        ],
+        "animate": [
+          "wave"
+        ]
+      },
+      "animations": {
+        "wave": "animation.cosmos.flag_cloth.wave"
+      },
+      "render_controllers": [
+        "controller.render.cosmos.flag_cloth"
+      ]
+    }
+  }
+}

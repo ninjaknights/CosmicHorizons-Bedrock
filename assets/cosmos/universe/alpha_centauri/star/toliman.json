@@ -1,0 +1,15 @@
+{
+  "name": "Toliman",
+  "type": "TEMP",
+  "parent": "alpha_centauri",
+  "temperature": 5000,
+  "model": {
+    "position" : [24500, 0, 288500],
+    "rotation" : [6, 18, -6],
+    "scale" : 9500
+  },
+  "info":{
+    "class": "K",
+    "luminosity ": 6
+  }
+}

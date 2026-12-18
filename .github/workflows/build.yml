@@ -1,0 +1,26 @@
+name: Windows client
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  client:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: xmake-io/github-action-setup-xmake@v1
+        with:
+          xmake-version: '3.1.3'
+      - uses: ZhongRuoyu/setup-llvm@v0
+        with:
+          llvm-version: '22'
+      - run: xmake f -p windows -a x64 -m release --target_type=client -y
+      - run: xmake build -y CosmicHorizonsBedrock
+      - run: xmake build -y sphere-test
+      - run: xmake run sphere-test
+      - run: xmake build -y space-test
+      - run: xmake run space-test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CosmicHorizonsBedrock-bedrock-1.26.60.5-win64
+          path: bin/
+          if-no-files-found: error

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:chiseled_lunar_regolith_from_stonecutting_lunar_regolith_pillar"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:lunar_regolith_pillar"
+      }
+    ],
+    "result": {
+      "item": "cosmos:chiseled_lunar_regolith",
+      "count": 1
+    }
+  }
+}

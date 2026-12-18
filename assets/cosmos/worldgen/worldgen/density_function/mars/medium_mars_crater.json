@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:flat_cache",
+  "argument": {
+    "type": "cosmos:moon_crater",
+    "input": {
+      "type": "minecraft:flat_cache",
+      "argument": {
+        "type": "minecraft:noise",
+        "noise": "cosmos:mars/medium_mars_crater_noise",
+        "xz_scale": 1,
+        "y_scale": 1
+      }
+    },
+    "range": 15,
+    "threshold": 1.05
+  }
+}

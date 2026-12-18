@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:moon/has_moon_gold_ore",
+  "features": "cosmos:moon/lunar_gold_ore_placed",
+  "step": "underground_ores"
+}

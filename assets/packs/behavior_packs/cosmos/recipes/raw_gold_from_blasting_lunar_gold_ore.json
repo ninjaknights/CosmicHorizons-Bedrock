@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:raw_gold_from_blasting_lunar_gold_ore"
+    },
+    "tags": [
+      "blast_furnace"
+    ],
+    "input": "cosmos:lunar_gold_ore",
+    "output": "minecraft:raw_gold"
+  }
+}

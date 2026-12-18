@@ -1,0 +1,49 @@
+{
+  "name": "Mercury",
+  "type": "NORMAL",
+  "parent": "solar_system/star/sun",
+  "dimension": {
+    "id": "cosmos:mercury",
+    "gravity": 0.38,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [-20550, 0, 30500],
+    "rotation": [0, 1, 5],
+    "scale": 350
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/mercury/albedo.png",
+    "normal": "cosmos:textures/universe/system/solar_system/mercury/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.4
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Planet",
+    "type": "Barren",
+    "composition": "Rocky",
+    "life": 0,
+    "temperature": 430
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cosmos:charged_quartz",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cosmos_charged_quartz",
+      "minecraft:display_name": {
+        "value": "item.cosmos.charged_quartz.name"
+      }
+    }
+  }
+}

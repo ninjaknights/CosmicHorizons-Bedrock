@@ -1,0 +1,55 @@
+{
+  "name": "Jupiter",
+  "type": "GAS",
+  "parent": "solar_system/star/sun",
+  "dimension": {
+    "id": "cosmos:jupiter",
+    "gravity": 2.53,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere_uv",
+      "realio": "realio:shape/sphere_uv",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [-156750, 0, 33600],
+    "rotation": [1, 2, 5],
+    "scale": 4800
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/jupiter/albedo.png",
+    "flow": "cosmos:textures/universe/system/solar_system/jupiter/flow.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.19
+  },
+  "atmosphere": {
+    "falloff": 10.39,
+    "scatter": 29,
+    "thickness": 1,
+    "wavelength": [440, 520, 680]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Gas Giant",
+    "type": "Stormy",
+    "composition": "Hydrogen",
+    "life": 0,
+    "temperature": -145
+  }
+}

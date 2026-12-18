@@ -1,0 +1,6351 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "cosmos:flag_cloth",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "component_groups": {
+      "cosmos:color_0": {
+        "minecraft:variant": {
+          "value": 0
+        }
+      },
+      "cosmos:color_1": {
+        "minecraft:variant": {
+          "value": 1
+        }
+      },
+      "cosmos:color_2": {
+        "minecraft:variant": {
+          "value": 2
+        }
+      },
+      "cosmos:color_3": {
+        "minecraft:variant": {
+          "value": 3
+        }
+      },
+      "cosmos:color_4": {
+        "minecraft:variant": {
+          "value": 4
+        }
+      },
+      "cosmos:color_5": {
+        "minecraft:variant": {
+          "value": 5
+        }
+      },
+      "cosmos:color_6": {
+        "minecraft:variant": {
+          "value": 6
+        }
+      },
+      "cosmos:color_7": {
+        "minecraft:variant": {
+          "value": 7
+        }
+      },
+      "cosmos:color_8": {
+        "minecraft:variant": {
+          "value": 8
+        }
+      },
+      "cosmos:color_9": {
+        "minecraft:variant": {
+          "value": 9
+        }
+      },
+      "cosmos:color_10": {
+        "minecraft:variant": {
+          "value": 10
+        }
+      },
+      "cosmos:color_11": {
+        "minecraft:variant": {
+          "value": 11
+        }
+      },
+      "cosmos:color_12": {
+        "minecraft:variant": {
+          "value": 12
+        }
+      },
+      "cosmos:color_13": {
+        "minecraft:variant": {
+          "value": 13
+        }
+      },
+      "cosmos:color_14": {
+        "minecraft:variant": {
+          "value": 14
+        }
+      },
+      "cosmos:color_15": {
+        "minecraft:variant": {
+          "value": 15
+        }
+      },
+      "cosmos:color_16": {
+        "minecraft:variant": {
+          "value": 16
+        }
+      },
+      "cosmos:pose_0": {
+        "minecraft:mark_variant": {
+          "value": 0
+        }
+      },
+      "cosmos:pose_1": {
+        "minecraft:mark_variant": {
+          "value": 1
+        }
+      },
+      "cosmos:pose_2": {
+        "minecraft:mark_variant": {
+          "value": 2
+        }
+      },
+      "cosmos:pose_3": {
+        "minecraft:mark_variant": {
+          "value": 3
+        }
+      },
+      "cosmos:pose_4": {
+        "minecraft:mark_variant": {
+          "value": 4
+        }
+      },
+      "cosmos:pose_5": {
+        "minecraft:mark_variant": {
+          "value": 5
+        }
+      },
+      "cosmos:pose_6": {
+        "minecraft:mark_variant": {
+          "value": 6
+        }
+      },
+      "cosmos:pose_7": {
+        "minecraft:mark_variant": {
+          "value": 7
+        }
+      },
+      "cosmos:pose_8": {
+        "minecraft:mark_variant": {
+          "value": 8
+        }
+      },
+      "cosmos:pose_9": {
+        "minecraft:mark_variant": {
+          "value": 9
+        }
+      },
+      "cosmos:pose_10": {
+        "minecraft:mark_variant": {
+          "value": 10
+        }
+      },
+      "cosmos:pose_11": {
+        "minecraft:mark_variant": {
+          "value": 11
+        }
+      },
+      "cosmos:pose_12": {
+        "minecraft:mark_variant": {
+          "value": 12
+        }
+      },
+      "cosmos:pose_13": {
+        "minecraft:mark_variant": {
+          "value": 13
+        }
+      },
+      "cosmos:pose_14": {
+        "minecraft:mark_variant": {
+          "value": 14
+        }
+      },
+      "cosmos:pose_15": {
+        "minecraft:mark_variant": {
+          "value": 15
+        }
+      },
+      "cosmos:pose_16": {
+        "minecraft:mark_variant": {
+          "value": 16
+        }
+      },
+      "cosmos:pose_17": {
+        "minecraft:mark_variant": {
+          "value": 17
+        }
+      },
+      "cosmos:pose_18": {
+        "minecraft:mark_variant": {
+          "value": 18
+        }
+      },
+      "cosmos:pose_19": {
+        "minecraft:mark_variant": {
+          "value": 19
+        }
+      },
+      "cosmos:seed_0": {
+        "minecraft:skin_id": {
+          "value": 0
+        }
+      },
+      "cosmos:seed_1": {
+        "minecraft:skin_id": {
+          "value": 1
+        }
+      },
+      "cosmos:seed_2": {
+        "minecraft:skin_id": {
+          "value": 2
+        }
+      },
+      "cosmos:seed_3": {
+        "minecraft:skin_id": {
+          "value": 3
+        }
+      },
+      "cosmos:seed_4": {
+        "minecraft:skin_id": {
+          "value": 4
+        }
+      },
+      "cosmos:seed_5": {
+        "minecraft:skin_id": {
+          "value": 5
+        }
+      },
+      "cosmos:seed_6": {
+        "minecraft:skin_id": {
+          "value": 6
+        }
+      },
+      "cosmos:seed_7": {
+        "minecraft:skin_id": {
+          "value": 7
+        }
+      },
+      "cosmos:seed_8": {
+        "minecraft:skin_id": {
+          "value": 8
+        }
+      },
+      "cosmos:seed_9": {
+        "minecraft:skin_id": {
+          "value": 9
+        }
+      },
+      "cosmos:seed_10": {
+        "minecraft:skin_id": {
+          "value": 10
+        }
+      },
+      "cosmos:seed_11": {
+        "minecraft:skin_id": {
+          "value": 11
+        }
+      },
+      "cosmos:seed_12": {
+        "minecraft:skin_id": {
+          "value": 12
+        }
+      },
+      "cosmos:seed_13": {
+        "minecraft:skin_id": {
+          "value": 13
+        }
+      },
+      "cosmos:seed_14": {
+        "minecraft:skin_id": {
+          "value": 14
+        }
+      },
+      "cosmos:seed_15": {
+        "minecraft:skin_id": {
+          "value": 15
+        }
+      },
+      "cosmos:seed_16": {
+        "minecraft:skin_id": {
+          "value": 16
+        }
+      },
+      "cosmos:seed_17": {
+        "minecraft:skin_id": {
+          "value": 17
+        }
+      },
+      "cosmos:seed_18": {
+        "minecraft:skin_id": {
+          "value": 18
+        }
+      },
+      "cosmos:seed_19": {
+        "minecraft:skin_id": {
+          "value": 19
+        }
+      },
+      "cosmos:seed_20": {
+        "minecraft:skin_id": {
+          "value": 20
+        }
+      },
+      "cosmos:seed_21": {
+        "minecraft:skin_id": {
+          "value": 21
+        }
+      },
+      "cosmos:seed_22": {
+        "minecraft:skin_id": {
+          "value": 22
+        }
+      },
+      "cosmos:seed_23": {
+        "minecraft:skin_id": {
+          "value": 23
+        }
+      },
+      "cosmos:seed_24": {
+        "minecraft:skin_id": {
+          "value": 24
+        }
+      },
+      "cosmos:seed_25": {
+        "minecraft:skin_id": {
+          "value": 25
+        }
+      },
+      "cosmos:seed_26": {
+        "minecraft:skin_id": {
+          "value": 26
+        }
+      },
+      "cosmos:seed_27": {
+        "minecraft:skin_id": {
+          "value": 27
+        }
+      },
+      "cosmos:seed_28": {
+        "minecraft:skin_id": {
+          "value": 28
+        }
+      },
+      "cosmos:seed_29": {
+        "minecraft:skin_id": {
+          "value": 29
+        }
+      },
+      "cosmos:seed_30": {
+        "minecraft:skin_id": {
+          "value": 30
+        }
+      },
+      "cosmos:seed_31": {
+        "minecraft:skin_id": {
+          "value": 31
+        }
+      },
+      "cosmos:seed_32": {
+        "minecraft:skin_id": {
+          "value": 32
+        }
+      },
+      "cosmos:seed_33": {
+        "minecraft:skin_id": {
+          "value": 33
+        }
+      },
+      "cosmos:seed_34": {
+        "minecraft:skin_id": {
+          "value": 34
+        }
+      },
+      "cosmos:seed_35": {
+        "minecraft:skin_id": {
+          "value": 35
+        }
+      },
+      "cosmos:seed_36": {
+        "minecraft:skin_id": {
+          "value": 36
+        }
+      },
+      "cosmos:seed_37": {
+        "minecraft:skin_id": {
+          "value": 37
+        }
+      },
+      "cosmos:seed_38": {
+        "minecraft:skin_id": {
+          "value": 38
+        }
+      },
+      "cosmos:seed_39": {
+        "minecraft:skin_id": {
+          "value": 39
+        }
+      },
+      "cosmos:seed_40": {
+        "minecraft:skin_id": {
+          "value": 40
+        }
+      },
+      "cosmos:seed_41": {
+        "minecraft:skin_id": {
+          "value": 41
+        }
+      },
+      "cosmos:seed_42": {
+        "minecraft:skin_id": {
+          "value": 42
+        }
+      },
+      "cosmos:seed_43": {
+        "minecraft:skin_id": {
+          "value": 43
+        }
+      },
+      "cosmos:seed_44": {
+        "minecraft:skin_id": {
+          "value": 44
+        }
+      },
+      "cosmos:seed_45": {
+        "minecraft:skin_id": {
+          "value": 45
+        }
+      },
+      "cosmos:seed_46": {
+        "minecraft:skin_id": {
+          "value": 46
+        }
+      },
+      "cosmos:seed_47": {
+        "minecraft:skin_id": {
+          "value": 47
+        }
+      },
+      "cosmos:seed_48": {
+        "minecraft:skin_id": {
+          "value": 48
+        }
+      },
+      "cosmos:seed_49": {
+        "minecraft:skin_id": {
+          "value": 49
+        }
+      },
+      "cosmos:seed_50": {
+        "minecraft:skin_id": {
+          "value": 50
+        }
+      },
+      "cosmos:seed_51": {
+        "minecraft:skin_id": {
+          "value": 51
+        }
+      },
+      "cosmos:seed_52": {
+        "minecraft:skin_id": {
+          "value": 52
+        }
+      },
+      "cosmos:seed_53": {
+        "minecraft:skin_id": {
+          "value": 53
+        }
+      },
+      "cosmos:seed_54": {
+        "minecraft:skin_id": {
+          "value": 54
+        }
+      },
+      "cosmos:seed_55": {
+        "minecraft:skin_id": {
+          "value": 55
+        }
+      },
+      "cosmos:seed_56": {
+        "minecraft:skin_id": {
+          "value": 56
+        }
+      },
+      "cosmos:seed_57": {
+        "minecraft:skin_id": {
+          "value": 57
+        }
+      },
+      "cosmos:seed_58": {
+        "minecraft:skin_id": {
+          "value": 58
+        }
+      },
+      "cosmos:seed_59": {
+        "minecraft:skin_id": {
+          "value": 59
+        }
+      },
+      "cosmos:seed_60": {
+        "minecraft:skin_id": {
+          "value": 60
+        }
+      },
+      "cosmos:seed_61": {
+        "minecraft:skin_id": {
+          "value": 61
+        }
+      },
+      "cosmos:seed_62": {
+        "minecraft:skin_id": {
+          "value": 62
+        }
+      },
+      "cosmos:seed_63": {
+        "minecraft:skin_id": {
+          "value": 63
+        }
+      }
+    },
+    "components": {
+      "minecraft:type_family": {
+        "family": [
+          "cosmos_flag_cloth",
+          "inanimate"
+        ]
+      },
+      "minecraft:collision_box": {
+        "width": 0.01,
+        "height": 0.01
+      },
+      "minecraft:physics": {
+        "has_gravity": false,
+        "has_collision": false
+      },
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": false
+      },
+      "minecraft:damage_sensor": {
+        "triggers": [
+          {
+            "cause": "all",
+            "deals_damage": "no"
+          }
+        ]
+      },
+      "minecraft:knockback_resistance": {
+        "value": 1.0
+      },
+      "minecraft:health": {
+        "value": 1,
+        "max": 1
+      },
+      "minecraft:fire_immune": {},
+      "minecraft:persistent": {}
+    },
+    "events": {
+      "cosmos:color_0": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_0"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_1": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_2": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_3": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_4": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_5": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_6": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_6"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_7": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_7"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_8": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_8"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_9": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_9"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_10": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_10"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_11": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_11"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_12": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_12"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_13": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_13"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_14",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_14": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_14"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_15",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_15": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_15"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_16"
+          ]
+        }
+      },
+      "cosmos:color_16": {
+        "add": {
+          "component_groups": [
+            "cosmos:color_16"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:color_0",
+            "cosmos:color_1",
+            "cosmos:color_2",
+            "cosmos:color_3",
+            "cosmos:color_4",
+            "cosmos:color_5",
+            "cosmos:color_6",
+            "cosmos:color_7",
+            "cosmos:color_8",
+            "cosmos:color_9",
+            "cosmos:color_10",
+            "cosmos:color_11",
+            "cosmos:color_12",
+            "cosmos:color_13",
+            "cosmos:color_14",
+            "cosmos:color_15"
+          ]
+        }
+      },
+      "cosmos:pose_0": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_0"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_1": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_2": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_3": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_4": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_5": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_6": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_6"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_7": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_7"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_8": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_8"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_9": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_9"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_10": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_10"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_11": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_11"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_12": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_12"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_13": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_13"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_14": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_14"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_15": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_15"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_16": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_16"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_17",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_17": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_17"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_18",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_18": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_18"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_19"
+          ]
+        }
+      },
+      "cosmos:pose_19": {
+        "add": {
+          "component_groups": [
+            "cosmos:pose_19"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:pose_0",
+            "cosmos:pose_1",
+            "cosmos:pose_2",
+            "cosmos:pose_3",
+            "cosmos:pose_4",
+            "cosmos:pose_5",
+            "cosmos:pose_6",
+            "cosmos:pose_7",
+            "cosmos:pose_8",
+            "cosmos:pose_9",
+            "cosmos:pose_10",
+            "cosmos:pose_11",
+            "cosmos:pose_12",
+            "cosmos:pose_13",
+            "cosmos:pose_14",
+            "cosmos:pose_15",
+            "cosmos:pose_16",
+            "cosmos:pose_17",
+            "cosmos:pose_18"
+          ]
+        }
+      },
+      "cosmos:seed_0": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_0"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_1": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_1"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_2": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_2"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_3": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_3"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_4": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_4"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_5": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_5"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_6": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_6"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_7": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_7"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_8": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_8"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_9": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_9"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_10": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_10"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_11": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_11"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_12": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_12"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_13": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_13"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_14": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_14"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_15": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_15"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_16": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_16"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_17": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_17"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_18": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_18"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_19": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_19"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_20": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_20"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_21": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_21"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_22": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_22"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_23": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_23"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_24": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_24"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_25": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_25"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_26": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_26"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_27": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_27"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_28": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_28"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_29": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_29"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_30": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_30"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_31": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_31"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_32": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_32"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_33": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_33"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_34": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_34"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_35": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_35"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_36": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_36"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_37": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_37"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_38": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_38"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_39": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_39"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_40": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_40"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_41": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_41"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_42": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_42"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_43": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_43"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_44": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_44"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_45": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_45"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_46": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_46"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_47": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_47"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_48": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_48"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_49": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_49"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_50": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_50"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_51": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_51"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_52": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_52"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_53": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_53"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_54": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_54"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_55": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_55"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_56": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_56"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_57": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_57"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_58": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_58"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_59": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_59"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_60": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_60"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_61",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_61": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_61"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_62",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_62": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_62"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_63"
+          ]
+        }
+      },
+      "cosmos:seed_63": {
+        "add": {
+          "component_groups": [
+            "cosmos:seed_63"
+          ]
+        },
+        "remove": {
+          "component_groups": [
+            "cosmos:seed_0",
+            "cosmos:seed_1",
+            "cosmos:seed_2",
+            "cosmos:seed_3",
+            "cosmos:seed_4",
+            "cosmos:seed_5",
+            "cosmos:seed_6",
+            "cosmos:seed_7",
+            "cosmos:seed_8",
+            "cosmos:seed_9",
+            "cosmos:seed_10",
+            "cosmos:seed_11",
+            "cosmos:seed_12",
+            "cosmos:seed_13",
+            "cosmos:seed_14",
+            "cosmos:seed_15",
+            "cosmos:seed_16",
+            "cosmos:seed_17",
+            "cosmos:seed_18",
+            "cosmos:seed_19",
+            "cosmos:seed_20",
+            "cosmos:seed_21",
+            "cosmos:seed_22",
+            "cosmos:seed_23",
+            "cosmos:seed_24",
+            "cosmos:seed_25",
+            "cosmos:seed_26",
+            "cosmos:seed_27",
+            "cosmos:seed_28",
+            "cosmos:seed_29",
+            "cosmos:seed_30",
+            "cosmos:seed_31",
+            "cosmos:seed_32",
+            "cosmos:seed_33",
+            "cosmos:seed_34",
+            "cosmos:seed_35",
+            "cosmos:seed_36",
+            "cosmos:seed_37",
+            "cosmos:seed_38",
+            "cosmos:seed_39",
+            "cosmos:seed_40",
+            "cosmos:seed_41",
+            "cosmos:seed_42",
+            "cosmos:seed_43",
+            "cosmos:seed_44",
+            "cosmos:seed_45",
+            "cosmos:seed_46",
+            "cosmos:seed_47",
+            "cosmos:seed_48",
+            "cosmos:seed_49",
+            "cosmos:seed_50",
+            "cosmos:seed_51",
+            "cosmos:seed_52",
+            "cosmos:seed_53",
+            "cosmos:seed_54",
+            "cosmos:seed_55",
+            "cosmos:seed_56",
+            "cosmos:seed_57",
+            "cosmos:seed_58",
+            "cosmos:seed_59",
+            "cosmos:seed_60",
+            "cosmos:seed_61",
+            "cosmos:seed_62"
+          ]
+        }
+      }
+    }
+  }
+}

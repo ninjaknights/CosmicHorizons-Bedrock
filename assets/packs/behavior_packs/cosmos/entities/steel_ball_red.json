@@ -1,0 +1,44 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:entity": {
+    "description": {
+      "identifier": "cosmos:steel_ball_red",
+      "is_spawnable": false,
+      "is_summonable": true
+    },
+    "components": {
+      "minecraft:collision_box": {
+        "width": 0.25,
+        "height": 0.25
+      },
+      "minecraft:physics": {},
+      "minecraft:pushable": {
+        "is_pushable": false,
+        "is_pushable_by_piston": true
+      },
+      "minecraft:projectile": {
+        "power": 1.3,
+        "gravity": 0.05,
+        "inertia": 0.99,
+        "liquid_inertia": 0.6,
+        "anchor": 1,
+        "offset": [
+          0,
+          -0.1,
+          0
+        ],
+        "on_hit": {
+          "stick_in_ground": {
+            "shake_time": 0
+          },
+          "impact_damage": {
+            "damage": 2,
+            "knockback": true,
+            "destroy_on_hit": false
+          }
+        },
+        "should_bounce": true
+      }
+    }
+  }
+}

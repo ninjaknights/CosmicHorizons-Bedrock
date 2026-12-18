@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:riveted_steel_block_from_stonecutting_folded_steel_block"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:folded_steel_block"
+      }
+    ],
+    "result": {
+      "item": "cosmos:riveted_steel_block",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Venus",
+  "type": "NORMAL",
+  "parent": "solar_system/star/sun",
+  "dimension": {
+    "id": "cosmos:venus",
+    "gravity": 0.91,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [-21600, 0, 48250],
+    "rotation": [1, 2, 3],
+    "scale": 870
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/venus/albedo.png",
+    "emissive": "cosmos:textures/universe/system/solar_system/venus/emissive.png",
+    "normal": "cosmos:textures/universe/system/solar_system/venus/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.75
+  },
+  "atmosphere": {
+    "falloff": 11.2,
+    "scatter": 61.6,
+    "thickness": 1,
+    "wavelength": [550, 562, 710]
+  },
+  "cloud": {
+    "speed": 0.051,
+    "wind": 0.203,
+    "morph": 0.152,
+    "density": 0.38,
+    "size": 0.32,
+    "color": [1, 1, 1, 0.364532]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Planet",
+    "type": "Volcanic",
+    "composition": "Rocky",
+    "life": 0,
+    "temperature": 465
+  }
+}

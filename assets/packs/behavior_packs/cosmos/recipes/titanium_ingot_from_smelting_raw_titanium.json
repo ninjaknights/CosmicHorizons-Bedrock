@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:titanium_ingot_from_smelting_raw_titanium"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "cosmos:raw_titanium",
+    "output": "cosmos:titanium_ingot"
+  }
+}

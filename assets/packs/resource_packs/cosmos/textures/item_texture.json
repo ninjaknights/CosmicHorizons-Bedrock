@@ -1,0 +1,96 @@
+{
+  "resource_pack_name": "cosmos",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "cosmos_charged_quartz": {
+      "textures": "textures/items/cosmos/charged_quartz"
+    },
+    "cosmos_nickel_ingot": {
+      "textures": "textures/items/cosmos/nickel_ingot"
+    },
+    "cosmos_raw_nickel": {
+      "textures": "textures/items/cosmos/raw_nickel"
+    },
+    "cosmos_raw_titanium": {
+      "textures": "textures/items/cosmos/raw_titanium"
+    },
+    "cosmos_steel_ingot": {
+      "textures": "textures/items/cosmos/steel_ingot"
+    },
+    "cosmos_titanium_ingot": {
+      "textures": "textures/items/cosmos/titanium_ingot"
+    },
+    "cosmos_marshmallow": {
+      "textures": "textures/items/cosmos/marshmallow"
+    },
+    "cosmos_roasting_stick": {
+      "textures": "textures/items/cosmos/roasting_stick"
+    },
+    "cosmos_marshmallow_on_a_stick_raw_gui": {
+      "textures": "textures/items/cosmos/marshmallow_on_a_stick_raw_gui"
+    },
+    "cosmos_marshmallow_on_a_stick_toasted_gui": {
+      "textures": "textures/items/cosmos/marshmallow_on_a_stick_toasted_gui"
+    },
+    "cosmos_marshmallow_on_a_stick_gooey_gui": {
+      "textures": "textures/items/cosmos/marshmallow_on_a_stick_gooey_gui"
+    },
+    "cosmos_marshmallow_on_a_stick_golden_gui": {
+      "textures": "textures/items/cosmos/marshmallow_on_a_stick_golden_gui"
+    },
+    "cosmos_marshmallow_on_a_stick_charred_gui": {
+      "textures": "textures/items/cosmos/marshmallow_on_a_stick_charred_gui"
+    },
+    "cosmos_marshmallow_on_a_stick_flaming_gui": {
+      "textures": "textures/items/cosmos/marshmallow_on_a_stick_flaming_gui"
+    },
+    "cosmos_steel_ball_white": {
+      "textures": "textures/items/cosmos/steel_ball_white"
+    },
+    "cosmos_steel_ball_red": {
+      "textures": "textures/items/cosmos/steel_ball_red"
+    },
+    "cosmos_steel_ball_orange": {
+      "textures": "textures/items/cosmos/steel_ball_orange"
+    },
+    "cosmos_steel_ball_yellow": {
+      "textures": "textures/items/cosmos/steel_ball_yellow"
+    },
+    "cosmos_steel_ball_green": {
+      "textures": "textures/items/cosmos/steel_ball_green"
+    },
+    "cosmos_steel_ball_cyan": {
+      "textures": "textures/items/cosmos/steel_ball_cyan"
+    },
+    "cosmos_steel_ball_blue": {
+      "textures": "textures/items/cosmos/steel_ball_blue"
+    },
+    "cosmos_steel_ball_magenta": {
+      "textures": "textures/items/cosmos/steel_ball_magenta"
+    },
+    "cosmos_steel_ball_pink": {
+      "textures": "textures/items/cosmos/steel_ball_pink"
+    },
+    "cosmos_blackhole_grenade": {
+      "textures": "textures/items/cosmos/blackhole_grenade"
+    },
+    "cosmos_blast_charge": {
+      "textures": "textures/items/cosmos/blast_charge"
+    },
+    "cosmos_space_suit_helmet": {
+      "textures": "textures/items/cosmos/space_suit_helmet"
+    },
+    "cosmos_space_suit_chestplate": {
+      "textures": "textures/items/cosmos/space_suit_chestplate"
+    },
+    "cosmos_space_suit_leggings": {
+      "textures": "textures/items/cosmos/space_suit_leggings"
+    },
+    "cosmos_space_suit_boots": {
+      "textures": "textures/items/cosmos/space_suit_boots"
+    },
+    "cosmos_steel_ship": {
+      "textures": "textures/items/cosmos/steel_ship"
+    }
+  }
+}

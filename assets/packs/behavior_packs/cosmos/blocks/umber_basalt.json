@@ -1,0 +1,28 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:umber_basalt",
+      "menu_category": {
+        "category": "nature"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.25
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 4.2
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/umber_basalt.json",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cosmos_umber_basalt",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Europa",
+  "type": "NORMAL",
+  "parent": "solar_system/planet/jupiter",
+  "dimension": {
+    "id": "cosmos:europa",
+    "gravity": 0.13,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [-141800, 1300, 42200],
+    "rotation": [0, 1, 3],
+    "scale": 270
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/europa/albedo.png",
+    "specular": "cosmos:textures/universe/system/solar_system/europa/specular.png",
+    "normal": "cosmos:textures/universe/system/solar_system/europa/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.24
+  },
+  "atmosphere": {
+    "falloff": 10.03,
+    "scatter": 43.7,
+    "thickness": 1,
+    "wavelength": [682, 634, 598]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Satellite",
+    "type": "Icy",
+    "composition": "Liquid Methane",
+    "life": 0,
+    "temperature": -220
+  }
+}

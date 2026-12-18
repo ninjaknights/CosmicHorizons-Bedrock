@@ -1,0 +1,145 @@
+{
+  "name": "Earth",
+  "type": "NORMAL",
+  "parent": "solar_system/star/sun",
+  "dimension": {
+    "id": "minecraft:overworld",
+    "gravity": 1,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [-13750, 0, 73500],
+    "rotation": [4, 5, 6],
+    "scale": 915
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/earth/albedo.png",
+    "night": "cosmos:textures/universe/system/solar_system/earth/night.png",
+    "specular": "cosmos:textures/universe/system/solar_system/earth/specular.png",
+    "normal": "cosmos:textures/universe/system/solar_system/earth/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": true,
+    "strength": 0.14
+  },
+  "atmosphere": {
+    "falloff": 9.59,
+    "scatter": 46.5,
+    "thickness": 1,
+    "wavelength": [805, 540, 440]
+  },
+  "cloud": {
+    "speed": 0.05,
+    "wind": 0.2,
+    "morph": 0.15,
+    "density": 0.535,
+    "size": 0.25,
+    "color": [1, 1, 1, 0.8]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [70, 0, 25]
+    },
+    "skybox": {
+      "rotation": [-15, 10, 15],
+      "speed": [0, 0.3, 1],
+      "fade": "DAY",
+      "meteors": true
+    },
+    "atmosphere": {
+      "day": [0.090, 0.420, 0.960],
+      "night": [0.000, 0.000, 0.000],
+      "glow": [1.400, 0.320, 0.030],
+      "haze": [0.980, 0.480, 0.120],
+      "density": 1
+    },
+    "bodies": [
+      {
+        "object": "solar_system/star/sun",
+        "scale": 1,
+        "rotation": [10, 20, 5],
+        "orbit": {
+          "rotation": [0, 0, 0],
+          "speed": [0, 0, 1],
+          "distance": 3.9
+        }
+      },
+      {
+        "object": "solar_system/planet/satellite/moon",
+        "scale": 1,
+        "phases": 8,
+        "rotation": [10, 35, 14],
+        "orbit": {
+          "rotation": [0, 0, 180],
+          "speed": [0, 0, 1],
+          "distance": 4.2
+        }
+      },
+      {
+        "object": "solar_system/planet/venus",
+        "scale": 1,
+        "rotation": [-9, 15, -19],
+        "orbit": {
+          "rotation": [0, 34, 67],
+          "speed": [0, 0, 1],
+          "distance": 10
+        }
+      },
+      {
+        "object": "solar_system/planet/mars",
+        "scale": 1,
+        "rotation": [10, 35, 25],
+        "orbit": {
+          "rotation": [54, -23, 0],
+          "speed": [0, 0, 1],
+          "distance": 8.5
+        }
+      }
+    ]
+  },
+  "weather": {
+    "aurora": {
+      "top": [0.0, 0.0, 0.0],
+      "upper": [0.0, 0.3, 0.15],
+      "mid": [0.0, 0.85, 0.4],
+      "bottom": [0.6, 1.0, 0.7],
+      "gradient": 0.06,
+      "biomes": [
+        "#c:is_cold",
+        "#forge:is_cold",
+        "#minecraft:is_taiga"
+      ]
+    },
+    "meteor": {
+      "shower": 0.053,
+      "crash": 0.0,
+      "timer": 3400,
+      "bunches": 1,
+      "bunchSize": 3,
+      "randoms": 3,
+      "atmosphere": true
+    },
+    "storm": {
+      "twister": 0.01,
+      "tornado": 0.0,
+      "thunder": 0.0,
+      "color": [1, 1, 1],
+      "timer": 9600
+    }
+  },
+  "info": {
+    "classification": "Planet",
+    "type": "Terrestrial",
+    "composition": "Rocky",
+    "life": 98,
+    "temperature": 27
+  }
+}

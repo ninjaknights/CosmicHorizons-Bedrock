@@ -1,0 +1,93 @@
+{
+  "name": "Moon",
+  "type": "NORMAL",
+  "parent": "solar_system/planet/earth",
+  "dimension": {
+    "id": "cosmos:moon",
+    "gravity": 0.17,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [-14950, 500, 68400],
+    "rotation": [2, 4, 3],
+    "scale": 300
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/moon/albedo.png",
+    "normal": "cosmos:textures/universe/system/solar_system/moon/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.42
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [70, 0, 25]
+    },
+    "skybox": {
+      "rotation": [25, 60, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    },
+    "bodies": [
+      {
+        "object": "solar_system/planet/earth",
+        "scale": 1.2,
+        "phases": 32,
+        "rotation": [-10, -20, 15],
+        "orbit": {
+          "rotation": [0, 0, 180],
+          "speed": [0, 0, 1],
+          "distance": 1.35
+        }
+      },
+      {
+        "object": "solar_system/star/sun",
+        "scale": 1.15,
+        "rotation": [15, -20, 25],
+        "orbit": {
+          "rotation": [0, 0, 0],
+          "speed": [0, 0, 1],
+          "distance": 3.5
+        }
+      },
+      {
+        "object": "solar_system/planet/mars",
+        "scale": 1,
+        "rotation": [10, 35, 25],
+        "orbit": {
+          "rotation": [90, 90, 0],
+          "speed": [0, 0, 1],
+          "distance": 13
+        }
+      }
+    ]
+  },
+  "weather": {
+    "meteor": {
+      "shower": 0.122,
+      "crash": 0.088,
+      "timer": 2400,
+      "bunches": 1,
+      "bunchSize": 3,
+      "randoms": 3,
+      "atmosphere": false
+    }
+  },
+  "info": {
+    "classification": "Satellite",
+    "type": "Barren",
+    "composition": "Rocky",
+    "life": 0,
+    "temperature": -133
+  }
+}

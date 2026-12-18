@@ -1,0 +1,72 @@
+{
+  "name": "Erebus",
+  "type": "NORMAL",
+  "parent": "gaia_bh_1/star/vega",
+  "dimension": {
+    "id": "cosmos:erebus",
+    "gravity": 0.98,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [20000, 0, 0],
+    "rotation": [6, 5, 4],
+    "scale": 1515
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/gaia_bh_1/erebus/albedo.png",
+    "night": "cosmos:textures/universe/system/gaia_bh_1/erebus/night.png",
+    "specular": "cosmos:textures/universe/system/gaia_bh_1/erebus/specular.png",
+    "normal": "cosmos:textures/universe/system/gaia_bh_1/erebus/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": true,
+    "strength": 0.13
+  },
+  "atmosphere": {
+    "falloff": 10.86,
+    "scatter": 23.8,
+    "thickness": 1,
+    "wavelength": [400, 480, 410]
+  },
+  "rings": [
+    {
+      "name": "A",
+      "rotation": [6, 5, 4],
+      "scale": [2550, 3450],
+      "texture": "cosmos:textures/universe/system/gaia_bh_1/erebus/ring.png",
+      "particle": {
+        "count": 50000,
+        "size": 27,
+        "height": 22,
+        "lod": 5000,
+        "texture": "cosmos:textures/universe/system/gaia_bh_1/erebus/particle.png"
+      }
+    }
+  ],
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Planet",
+    "type": "Terrestrial",
+    "composition": "Rocky",
+    "life": 95,
+    "temperature": 30
+  }
+}

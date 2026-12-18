@@ -1,0 +1,56 @@
+{
+  "name": "Sin",
+  "type": "NORMAL",
+  "parent": "b1400_centauri/planet/sin",
+  "dimension": {
+    "id": "cosmos:sin",
+    "gravity": 0.4,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [290000, 600, -111000],
+    "rotation": [2, 4, 3],
+    "scale": 500
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/b1400_centauri/sin/albedo.png",
+    "specular": "cosmos:textures/universe/system/b1400_centauri/sin/specular.png",
+    "normal": "cosmos:textures/universe/system/b1400_centauri/sin/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.6
+  },
+  "atmosphere": {
+    "falloff": 8.61,
+    "scatter": 23.5,
+    "thickness": 1,
+    "wavelength": [636, 796, 832]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Satellite",
+    "type": "Barren",
+    "composition": "Rocky",
+    "life": 0,
+    "temperature": -133
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:cut_steel_block_from_stonecutting_grooved_steel_block"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:grooved_steel_block"
+      }
+    ],
+    "result": {
+      "item": "cosmos:cut_steel_block",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:pure_charged_quartz_base",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/pure_charged_quartz_base.json",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "cosmos_pure_charged_quartz_base_top",
+          "render_method": "blend"
+        },
+        "down": {
+          "texture": "cosmos_pure_charged_quartz_base_bottom",
+          "render_method": "blend"
+        },
+        "north": {
+          "texture": "cosmos_pure_charged_quartz_base_side",
+          "render_method": "blend"
+        },
+        "south": {
+          "texture": "cosmos_pure_charged_quartz_base_side",
+          "render_method": "blend"
+        },
+        "east": {
+          "texture": "cosmos_pure_charged_quartz_base_side",
+          "render_method": "blend"
+        },
+        "west": {
+          "texture": "cosmos_pure_charged_quartz_base_side",
+          "render_method": "blend"
+        },
+        "*": {
+          "texture": "cosmos_pure_charged_quartz_base_side",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:light_dampening": 0
+    }
+  }
+}

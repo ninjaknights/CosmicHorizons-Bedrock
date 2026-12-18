@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:mars/has_mars_iron_ore",
+  "features": "cosmos:mars/umber_iron_ore_placed",
+  "step": "underground_ores"
+}

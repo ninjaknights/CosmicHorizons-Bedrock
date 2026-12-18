@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Cosmic Horizons Bedrock",
+    "description": "Cosmic Horizons textures (CC BY-NC-SA 4.0, (c) GHO__ST)",
+    "uuid": "7412d98c-5834-4f28-bbbe-732ac01568fa",
+    "min_engine_version": [
+      1,
+      21,
+      70
+    ],
+    "version": [
+      0,
+      12,
+      2
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "9bd408fa-01e4-436f-a24b-9fd608945f51",
+      "version": [
+        0,
+        12,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "name": "J1407B",
+  "type": "GAS",
+  "parent": "b1400_centauri/star/j1407",
+  "dimension": {
+    "id": "cosmos:j1407b",
+    "gravity": 3.2,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere_uv",
+      "realio": "realio:shape/sphere_uv",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [350000, 0, 0],
+    "rotation": [1, 2, -2],
+    "scale": 5500
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/b1400_centauri/j1407b/albedo.png",
+    "flow": "cosmos:textures/universe/system/b1400_centauri/j1407b/flow.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.34
+  },
+  "atmosphere": {
+    "falloff": 8.73,
+    "scatter": 15.6,
+    "thickness": 1,
+    "wavelength": [456, 500, 620]
+  },
+  "rings": [
+    {
+      "name": "Ring 1",
+      "rotation": [1, 2, -2],
+      "scale": [12800, 25000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring1.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 4000,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 2",
+      "rotation": [1, 2, -2],
+      "scale": [26000, 50000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring2.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 4000,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 3",
+      "rotation": [1, 2, -2],
+      "scale": [50250, 72000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring3.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 4000,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 4",
+      "rotation": [1, 2, -2],
+      "scale": [76000, 90000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring4.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 4500,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 5",
+      "rotation": [1, 2, -2],
+      "scale": [101000, 111000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring5.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 4500,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 6",
+      "rotation": [1, 2, -2],
+      "scale": [112000, 212000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring6.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 4500,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 7",
+      "rotation": [1, 2, -2],
+      "scale": [220000, 275000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring7.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 5000,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    },
+    {
+      "name": "Ring 8",
+      "rotation": [1, 2, -2],
+      "scale": [255000, 360000],
+      "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/ring8.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 24,
+        "lod": 5000,
+        "texture": "cosmos:textures/universe/system/b1400_centauri/j1407b/particle.png"
+      }
+    }
+  ],
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Gas Giant",
+    "type": "Extremely Stormy",
+    "composition": "Hydrogen-Nitrogen",
+    "life": 1.1,
+    "temperature": 700
+  }
+}

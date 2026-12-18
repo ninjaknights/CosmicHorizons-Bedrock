@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:moon/has_moon_spikes",
+  "features": "cosmos:moon/moon_spikes_placed",
+  "step": "underground_decoration"
+}

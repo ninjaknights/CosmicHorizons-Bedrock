@@ -1,0 +1,15 @@
+{
+  "name": "J1407",
+  "type": "TEMP",
+  "parent": "b1400_centauri",
+  "temperature": 4400,
+  "model": {
+    "position" : [0, 0, 0],
+    "rotation" : [6, -18, -4],
+    "scale" : 15500
+  },
+  "info":{
+    "class": "K",
+    "luminosity ": 1.4
+  }
+}

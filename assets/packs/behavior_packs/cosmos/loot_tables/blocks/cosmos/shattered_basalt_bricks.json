@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "cosmos:shattered_basalt_bricks",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

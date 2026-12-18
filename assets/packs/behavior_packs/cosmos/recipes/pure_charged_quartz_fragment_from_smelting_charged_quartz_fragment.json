@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:pure_charged_quartz_fragment_from_smelting_charged_quartz_fragment"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "cosmos:charged_quartz_fragment",
+    "output": "cosmos:pure_charged_quartz_fragment"
+  }
+}

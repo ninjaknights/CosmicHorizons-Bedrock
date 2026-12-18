@@ -1,0 +1,18 @@
+{
+  "name": "B1400 Centauri",
+  "type": "PRE",
+  "dimension": {
+    "id": "cosmos:b1400_centauri",
+    "gravity": 0.0
+  },
+  "skybox": {
+    "type": "PRE",
+    "class": "CLASSIC",
+    "seed": 100,
+    "core_color": [1.0, 0.9176, 0.9020],
+    "middle_color": [0.8353, 0.6471, 0.2980],
+    "edge_color": [0.8000, 0.3216, 0.0627],
+    "distance": 0.435
+  },
+  "light_color": [1.212,1.04,0.9]
+}

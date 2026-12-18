@@ -1,0 +1,25 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cosmos:nickel_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "III",
+      "III",
+      "III"
+    ],
+    "key": {
+      "I": {
+        "item": "cosmos:nickel_ingot"
+      }
+    },
+    "result": {
+      "item": "cosmos:nickel_block",
+      "count": 1
+    }
+  }
+}

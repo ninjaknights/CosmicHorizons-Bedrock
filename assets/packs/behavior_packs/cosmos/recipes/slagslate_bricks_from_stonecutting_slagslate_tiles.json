@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:slagslate_bricks_from_stonecutting_slagslate_tiles"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:slagslate_tiles"
+      }
+    ],
+    "result": {
+      "item": "cosmos:slagslate_bricks",
+      "count": 1
+    }
+  }
+}

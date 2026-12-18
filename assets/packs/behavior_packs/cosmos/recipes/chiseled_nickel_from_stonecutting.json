@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:chiseled_nickel_from_stonecutting"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:nickel_block"
+      }
+    ],
+    "result": {
+      "item": "cosmos:chiseled_nickel",
+      "count": 8
+    }
+  }
+}

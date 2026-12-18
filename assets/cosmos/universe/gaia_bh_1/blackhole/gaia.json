@@ -1,0 +1,16 @@
+{
+  "name": "Gaia Blackhole",
+  "type": "TEMP",
+  "parent": "gaia_bh_1",
+  "temperature": 30000,
+  "accretion" : {
+    "speed": 0.105,
+    "scale": 1.3,
+    "twist": 3.5
+  },
+  "model": {
+    "position" : [80000, 2000, 4500],
+    "rotation" : [-12,7,-10],
+    "scale" : 24000
+  }
+}

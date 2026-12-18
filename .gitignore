@@ -1,0 +1,7 @@
+.xmake/
+build/
+bin/
+__pycache__/
+# Pictures written by worldgen-test.
+/mars-*.png
+/moon-*.png

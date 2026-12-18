@@ -1,0 +1,289 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:pure_charged_quartz_fragment",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "cosmos:position": [
+          "center",
+          "north_west",
+          "north_east",
+          "south_east",
+          "south_west"
+        ]
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/pure_charged_quartz_fragment.json",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:geometry": "geometry.cosmos.pure_charged_quartz_fragment_center",
+      "minecraft:material_instances": {
+        "cosmos_pure_charged_quartz_fragment": {
+          "texture": "cosmos_pure_charged_quartz_fragment",
+          "render_method": "blend"
+        },
+        "*": {
+          "texture": "cosmos_pure_charged_quartz_fragment",
+          "render_method": "blend"
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -4,
+          0.0,
+          -4
+        ],
+        "size": [
+          8,
+          16.0,
+          8
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          -4,
+          0.0,
+          -4
+        ],
+        "size": [
+          8,
+          16.0,
+          8
+        ]
+      },
+      "minecraft:light_dampening": 0
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('cosmos:position') == 'center'",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.pure_charged_quartz_fragment_center",
+          "minecraft:material_instances": {
+            "cosmos_pure_charged_quartz_fragment": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            },
+            "*": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -4,
+              0.0,
+              -4
+            ],
+            "size": [
+              8,
+              16.0,
+              8
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -4,
+              0.0,
+              -4
+            ],
+            "size": [
+              8,
+              16.0,
+              8
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:position') == 'north_west'",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.pure_charged_quartz_fragment_corner",
+          "minecraft:material_instances": {
+            "cosmos_pure_charged_quartz_fragment": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            },
+            "*": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              270,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:position') == 'north_east'",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.pure_charged_quartz_fragment_corner",
+          "minecraft:material_instances": {
+            "cosmos_pure_charged_quartz_fragment": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            },
+            "*": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              180,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:position') == 'south_east'",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.pure_charged_quartz_fragment_corner",
+          "minecraft:material_instances": {
+            "cosmos_pure_charged_quartz_fragment": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            },
+            "*": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:transformation": {
+            "rotation": [
+              0,
+              90,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:position') == 'south_west'",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.pure_charged_quartz_fragment_corner",
+          "minecraft:material_instances": {
+            "cosmos_pure_charged_quartz_fragment": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            },
+            "*": {
+              "texture": "cosmos_pure_charged_quartz_fragment",
+              "render_method": "blend"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              0,
+              0.0,
+              0
+            ],
+            "size": [
+              8.0,
+              16.0,
+              8.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2967 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:flag_top",
+      "menu_category": {
+        "category": "none"
+      },
+      "states": {
+        "cosmos:facing": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "cosmos:cell": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    },
+    "components": {
+      "minecraft:geometry": "geometry.cosmos.flag_top_down_0",
+      "minecraft:selection_box": {
+        "origin": [
+          5,
+          0,
+          -7
+        ],
+        "size": [
+          2,
+          16,
+          2
+        ]
+      },
+      "minecraft:collision_box": {
+        "origin": [
+          5,
+          0,
+          -7
+        ],
+        "size": [
+          2,
+          16,
+          2
+        ]
+      },
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cosmos_flag_pole",
+          "render_method": "alpha_test"
+        },
+        "cloth": {
+          "texture": "cosmos_flag_cloth",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.0
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/flag_top.json",
+      "minecraft:light_dampening": 0,
+      "minecraft:map_color": "#a7a7a7"
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_0",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_1",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_2",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_3",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_4",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_5",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_6",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_7",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_8",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_9",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_10",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 11",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_11",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 12",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_12",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 13",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_13",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 14",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_14",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 0 && q.block_state('cosmos:cell') == 15",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_down_15",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_0",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_1",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_2",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_3",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              -7
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_4",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_5",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_6",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_7",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              -3
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_8",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_9",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_10",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 11",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_11",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              1
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 12",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_12",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 13",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_13",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 14",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_14",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 1 && q.block_state('cosmos:cell') == 15",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_up_15",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              0,
+              5
+            ],
+            "size": [
+              2,
+              16,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_0",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_1",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_2",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_3",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_4",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_5",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_6",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_7",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_8",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_9",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_10",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 11",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_11",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 12",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_12",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 13",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_13",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 14",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_14",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 2 && q.block_state('cosmos:cell') == 15",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_north_15",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_0",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_1",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_2",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_3",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              1,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_4",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_5",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_6",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_7",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              5,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_8",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_9",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_10",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 11",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_11",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              9,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 12",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_12",
+          "minecraft:selection_box": {
+            "origin": [
+              5,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              5,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 13",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_13",
+          "minecraft:selection_box": {
+            "origin": [
+              1,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              1,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 14",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_14",
+          "minecraft:selection_box": {
+            "origin": [
+              -3,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -3,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 3 && q.block_state('cosmos:cell') == 15",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_south_15",
+          "minecraft:selection_box": {
+            "origin": [
+              -7,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -7,
+              13,
+              -8
+            ],
+            "size": [
+              2,
+              2,
+              16
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_0",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_1",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_2",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_3",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_4",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_5",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_6",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_7",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_8",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_9",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_10",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 11",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_11",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 12",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_12",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 13",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_13",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 14",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_14",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 4 && q.block_state('cosmos:cell') == 15",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_west_15",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 0",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_0",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_1",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_2",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_3",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              1,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              1,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_4",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_5",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_6",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_7",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              5,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              5,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_8",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 9",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_9",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 10",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_10",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 11",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_11",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              9,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              9,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 12",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_12",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -7
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 13",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_13",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              -3
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 14",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_14",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              1
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 5 && q.block_state('cosmos:cell') == 15",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.flag_top_east_15",
+          "minecraft:selection_box": {
+            "origin": [
+              -8,
+              13,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8,
+              13,
+              5
+            ],
+            "size": [
+              16,
+              2,
+              2
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cosmos:steel_ingot",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cosmos_steel_ingot",
+      "minecraft:display_name": {
+        "value": "item.cosmos.steel_ingot.name"
+      }
+    }
+  }
+}

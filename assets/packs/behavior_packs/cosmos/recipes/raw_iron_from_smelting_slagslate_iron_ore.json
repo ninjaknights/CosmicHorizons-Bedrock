@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:raw_iron_from_smelting_slagslate_iron_ore"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "cosmos:slagslate_iron_ore",
+    "output": "minecraft:raw_iron"
+  }
+}

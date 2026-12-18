@@ -1,0 +1,36 @@
+{
+  "temperature": -1,
+  "downfall": 0.5,
+  "has_precipitation": false,
+  "effects": {
+    "sky_color": 14722152,
+    "fog_color": 15774844,
+    "water_color": 2899164,
+    "water_fog_color": 4279476,
+    "grass_color": 1748235,
+    "foliage_color": 818447
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": {
+    "air": [
+      "minecraft:cave",
+      "minecraft:cave_extra_underground"
+    ]
+  },
+  "features": [
+    [],
+    [],
+    [
+
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}

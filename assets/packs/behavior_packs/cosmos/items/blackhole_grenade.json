@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cosmos:blackhole_grenade",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cosmos_blackhole_grenade",
+      "minecraft:display_name": {
+        "value": "item.cosmos.blackhole_grenade.name"
+      },
+      "minecraft:max_stack_size": 16,
+      "minecraft:throwable": {
+        "do_swing_animation": true,
+        "launch_power_scale": 1.0,
+        "max_launch_power": 1.0
+      },
+      "minecraft:projectile": {
+        "projectile_entity": "cosmos:blackhole_grenade",
+        "minimum_critical_power": 1.0
+      }
+    }
+  }
+}

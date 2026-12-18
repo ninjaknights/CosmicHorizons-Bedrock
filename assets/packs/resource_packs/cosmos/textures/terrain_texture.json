@@ -1,0 +1,596 @@
+{
+  "resource_pack_name": "cosmos",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "cosmos_anorthite": {
+      "textures": "textures/blocks/cosmos/anorthite"
+    },
+    "cosmos_ash_basalt": {
+      "textures": "textures/blocks/cosmos/ash_basalt"
+    },
+    "cosmos_ashstone": {
+      "textures": "textures/blocks/cosmos/ashstone"
+    },
+    "cosmos_ashstone_bricks": {
+      "textures": "textures/blocks/cosmos/ashstone_bricks"
+    },
+    "cosmos_ashstone_pillar_side": {
+      "textures": "textures/blocks/cosmos/ashstone_pillar_side"
+    },
+    "cosmos_ashstone_pillar_top": {
+      "textures": "textures/blocks/cosmos/ashstone_pillar_top"
+    },
+    "cosmos_basalt_gold_ore": {
+      "textures": "textures/blocks/cosmos/basalt_gold_ore"
+    },
+    "cosmos_basalt_iron_ore": {
+      "textures": "textures/blocks/cosmos/basalt_iron_ore"
+    },
+    "cosmos_basalt_spike_down": {
+      "textures": "textures/blocks/cosmos/basalt_spike_down"
+    },
+    "cosmos_basalt_spike_down_lower": {
+      "textures": "textures/blocks/cosmos/basalt_spike_down_lower"
+    },
+    "cosmos_basalt_spike_down_upper": {
+      "textures": "textures/blocks/cosmos/basalt_spike_down_upper"
+    },
+    "cosmos_basalt_spike_up": {
+      "textures": "textures/blocks/cosmos/basalt_spike_up"
+    },
+    "cosmos_basalt_spike_up_lower": {
+      "textures": "textures/blocks/cosmos/basalt_spike_up_lower"
+    },
+    "cosmos_basalt_spike_up_upper": {
+      "textures": "textures/blocks/cosmos/basalt_spike_up_upper"
+    },
+    "cosmos_basalt_titanium_ore": {
+      "textures": "textures/blocks/cosmos/basalt_titanium_ore"
+    },
+    "cosmos_blastproof_glass": {
+      "textures": "textures/blocks/cosmos/blastproof_glass"
+    },
+    "cosmos_blisterstone": {
+      "textures": "textures/blocks/cosmos/blisterstone"
+    },
+    "cosmos_blisterstone_bricks": {
+      "textures": "textures/blocks/cosmos/blisterstone_bricks"
+    },
+    "cosmos_blisterstone_pillar_side": {
+      "textures": "textures/blocks/cosmos/blisterstone_pillar_side"
+    },
+    "cosmos_blisterstone_pillar_top": {
+      "textures": "textures/blocks/cosmos/blisterstone_pillar_top"
+    },
+    "cosmos_bloodslate": {
+      "textures": "textures/blocks/cosmos/bloodslate"
+    },
+    "cosmos_brash_ice": {
+      "textures": "textures/blocks/cosmos/brash_ice"
+    },
+    "cosmos_brash_ice_bricks": {
+      "textures": "textures/blocks/cosmos/brash_ice_bricks"
+    },
+    "cosmos_brash_ice_pillar_side": {
+      "textures": "textures/blocks/cosmos/brash_ice_pillar_side"
+    },
+    "cosmos_brash_ice_pillar_top": {
+      "textures": "textures/blocks/cosmos/brash_ice_pillar_top"
+    },
+    "cosmos_breccia": {
+      "textures": "textures/blocks/cosmos/breccia"
+    },
+    "cosmos_breccia_bricks": {
+      "textures": "textures/blocks/cosmos/breccia_bricks"
+    },
+    "cosmos_breccia_pillar_side": {
+      "textures": "textures/blocks/cosmos/breccia_pillar_side"
+    },
+    "cosmos_breccia_pillar_top": {
+      "textures": "textures/blocks/cosmos/breccia_pillar_top"
+    },
+    "cosmos_carbon_side": {
+      "textures": "textures/blocks/cosmos/carbon_side"
+    },
+    "cosmos_carbon_top": {
+      "textures": "textures/blocks/cosmos/carbon_top"
+    },
+    "cosmos_charged_quartz_base_bottom": {
+      "textures": "textures/blocks/cosmos/charged_quartz_base_bottom"
+    },
+    "cosmos_charged_quartz_base_side": {
+      "textures": "textures/blocks/cosmos/charged_quartz_base_side"
+    },
+    "cosmos_charged_quartz_base_top": {
+      "textures": "textures/blocks/cosmos/charged_quartz_base_top"
+    },
+    "cosmos_charged_quartz_block": {
+      "textures": "textures/blocks/cosmos/charged_quartz_block"
+    },
+    "cosmos_charged_quartz_fragment": {
+      "textures": "textures/blocks/cosmos/charged_quartz_fragment"
+    },
+    "cosmos_charged_quartz_fragment_base": {
+      "textures": "textures/blocks/cosmos/charged_quartz_fragment_base"
+    },
+    "cosmos_chiseled_ashstone": {
+      "textures": "textures/blocks/cosmos/chiseled_ashstone"
+    },
+    "cosmos_chiseled_blisterstone_side": {
+      "textures": "textures/blocks/cosmos/chiseled_blisterstone_side"
+    },
+    "cosmos_chiseled_blisterstone_top": {
+      "textures": "textures/blocks/cosmos/chiseled_blisterstone_top"
+    },
+    "cosmos_chiseled_brash_ice": {
+      "textures": "textures/blocks/cosmos/chiseled_brash_ice"
+    },
+    "cosmos_chiseled_breccia": {
+      "textures": "textures/blocks/cosmos/chiseled_breccia"
+    },
+    "cosmos_chiseled_fractured_basalt": {
+      "textures": "textures/blocks/cosmos/chiseled_fractured_basalt"
+    },
+    "cosmos_chiseled_lunar_regolith": {
+      "textures": "textures/blocks/cosmos/chiseled_lunar_regolith"
+    },
+    "cosmos_chiseled_lunar_stone": {
+      "textures": "textures/blocks/cosmos/chiseled_lunar_stone"
+    },
+    "cosmos_chiseled_mercurian_basalt": {
+      "textures": "textures/blocks/cosmos/chiseled_mercurian_basalt"
+    },
+    "cosmos_chiseled_mercurian_regolith": {
+      "textures": "textures/blocks/cosmos/chiseled_mercurian_regolith"
+    },
+    "cosmos_chiseled_mercurian_stone": {
+      "textures": "textures/blocks/cosmos/chiseled_mercurian_stone"
+    },
+    "cosmos_chiseled_nickel": {
+      "textures": "textures/blocks/cosmos/chiseled_nickel"
+    },
+    "cosmos_chiseled_venusian_basalt": {
+      "textures": "textures/blocks/cosmos/chiseled_venusian_basalt"
+    },
+    "cosmos_chiseled_volcanic_sandstone": {
+      "textures": "textures/blocks/cosmos/chiseled_volcanic_sandstone"
+    },
+    "cosmos_cracked_ashstone_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_ashstone_bricks"
+    },
+    "cosmos_cracked_blisterstone_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_blisterstone_bricks"
+    },
+    "cosmos_cracked_brash_ice": {
+      "textures": "textures/blocks/cosmos/cracked_brash_ice"
+    },
+    "cosmos_cracked_brash_ice_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_brash_ice_bricks"
+    },
+    "cosmos_cracked_breccia_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_breccia_bricks"
+    },
+    "cosmos_cracked_lunar_regolith_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_lunar_regolith_bricks"
+    },
+    "cosmos_cracked_lunar_stone_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_lunar_stone_bricks"
+    },
+    "cosmos_cracked_mercurian_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_mercurian_basalt_bricks"
+    },
+    "cosmos_cracked_mercurian_regolith_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_mercurian_regolith_bricks"
+    },
+    "cosmos_cracked_mercurian_stone_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_mercurian_stone_bricks"
+    },
+    "cosmos_cracked_venusian_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/cracked_venusian_basalt_bricks"
+    },
+    "cosmos_crushed_basalt": {
+      "textures": "textures/blocks/cosmos/crushed_basalt"
+    },
+    "cosmos_cut_steel_block": {
+      "textures": "textures/blocks/cosmos/cut_steel_block"
+    },
+    "cosmos_cut_volcanic_sandstone": {
+      "textures": "textures/blocks/cosmos/cut_volcanic_sandstone"
+    },
+    "cosmos_dense_ice": {
+      "textures": "textures/blocks/cosmos/dense_ice"
+    },
+    "cosmos_dry_ice": {
+      "textures": "textures/blocks/cosmos/dry_ice"
+    },
+    "cosmos_ferric_husk": {
+      "textures": "textures/blocks/cosmos/ferric_husk"
+    },
+    "cosmos_ferric_stone": {
+      "textures": "textures/blocks/cosmos/ferric_stone"
+    },
+    "cosmos_flag_cloth": {
+      "textures": "textures/blocks/cosmos/flag_cloth"
+    },
+    "cosmos_flag_pole": {
+      "textures": "textures/blocks/cosmos/flag_pole"
+    },
+    "cosmos_flaking_slagslate": {
+      "textures": "textures/blocks/cosmos/flaking_slagslate"
+    },
+    "cosmos_folded_steel_block": {
+      "textures": "textures/blocks/cosmos/folded_steel_block"
+    },
+    "cosmos_fractured_basalt": {
+      "textures": "textures/blocks/cosmos/fractured_basalt"
+    },
+    "cosmos_fractured_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/fractured_basalt_bricks"
+    },
+    "cosmos_fractured_basalt_pillar_side": {
+      "textures": "textures/blocks/cosmos/fractured_basalt_pillar_side"
+    },
+    "cosmos_fractured_basalt_pillar_top": {
+      "textures": "textures/blocks/cosmos/fractured_basalt_pillar_top"
+    },
+    "cosmos_fractured_basalt_tiles": {
+      "textures": "textures/blocks/cosmos/fractured_basalt_tiles"
+    },
+    "cosmos_frosted_slagslate": {
+      "textures": "textures/blocks/cosmos/frosted_slagslate"
+    },
+    "cosmos_graphite_side": {
+      "textures": "textures/blocks/cosmos/graphite_side"
+    },
+    "cosmos_graphite_top": {
+      "textures": "textures/blocks/cosmos/graphite_top"
+    },
+    "cosmos_grooved_steel_block": {
+      "textures": "textures/blocks/cosmos/grooved_steel_block"
+    },
+    "cosmos_hematite": {
+      "textures": "textures/blocks/cosmos/hematite"
+    },
+    "cosmos_iron_rich_deepslate": {
+      "textures": "textures/blocks/cosmos/iron_rich_deepslate"
+    },
+    "cosmos_iron_slitstone": {
+      "textures": "textures/blocks/cosmos/iron_slitstone"
+    },
+    "cosmos_iron_veinstone": {
+      "textures": "textures/blocks/cosmos/iron_veinstone"
+    },
+    "cosmos_jagged_slagslate_down_base": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_down_base"
+    },
+    "cosmos_jagged_slagslate_down_frustum": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_down_frustum"
+    },
+    "cosmos_jagged_slagslate_down_middle": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_down_middle"
+    },
+    "cosmos_jagged_slagslate_down_tip": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_down_tip"
+    },
+    "cosmos_jagged_slagslate_down_tip_merge": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_down_tip_merge"
+    },
+    "cosmos_jagged_slagslate_up_base": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_up_base"
+    },
+    "cosmos_jagged_slagslate_up_frustum": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_up_frustum"
+    },
+    "cosmos_jagged_slagslate_up_middle": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_up_middle"
+    },
+    "cosmos_jagged_slagslate_up_tip": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_up_tip"
+    },
+    "cosmos_jagged_slagslate_up_tip_merge": {
+      "textures": "textures/blocks/cosmos/jagged_slagslate_up_tip_merge"
+    },
+    "cosmos_lunar_cobblestone": {
+      "textures": "textures/blocks/cosmos/lunar_cobblestone"
+    },
+    "cosmos_lunar_dust": {
+      "textures": "textures/blocks/cosmos/lunar_dust"
+    },
+    "cosmos_lunar_gold_ore": {
+      "textures": "textures/blocks/cosmos/lunar_gold_ore"
+    },
+    "cosmos_lunar_iron_ore": {
+      "textures": "textures/blocks/cosmos/lunar_iron_ore"
+    },
+    "cosmos_lunar_regolith": {
+      "textures": "textures/blocks/cosmos/lunar_regolith"
+    },
+    "cosmos_lunar_regolith_bricks": {
+      "textures": "textures/blocks/cosmos/lunar_regolith_bricks"
+    },
+    "cosmos_lunar_regolith_pillar_side": {
+      "textures": "textures/blocks/cosmos/lunar_regolith_pillar_side"
+    },
+    "cosmos_lunar_regolith_pillar_top": {
+      "textures": "textures/blocks/cosmos/lunar_regolith_pillar_top"
+    },
+    "cosmos_lunar_rubble": {
+      "textures": "textures/blocks/cosmos/lunar_rubble"
+    },
+    "cosmos_lunar_stone": {
+      "textures": "textures/blocks/cosmos/lunar_stone"
+    },
+    "cosmos_lunar_stone_bricks": {
+      "textures": "textures/blocks/cosmos/lunar_stone_bricks"
+    },
+    "cosmos_lunar_stone_pillar_side": {
+      "textures": "textures/blocks/cosmos/lunar_stone_pillar_side"
+    },
+    "cosmos_lunar_stone_pillar_top": {
+      "textures": "textures/blocks/cosmos/lunar_stone_pillar_top"
+    },
+    "cosmos_martian_clay": {
+      "textures": "textures/blocks/cosmos/martian_clay"
+    },
+    "cosmos_martian_cobblestone": {
+      "textures": "textures/blocks/cosmos/martian_cobblestone"
+    },
+    "cosmos_martian_dust": {
+      "textures": "textures/blocks/cosmos/martian_dust"
+    },
+    "cosmos_martian_gabbro": {
+      "textures": "textures/blocks/cosmos/martian_gabbro"
+    },
+    "cosmos_martian_scoria": {
+      "textures": "textures/blocks/cosmos/martian_scoria"
+    },
+    "cosmos_martian_sculpture": {
+      "textures": "textures/blocks/cosmos/martian_sculpture"
+    },
+    "cosmos_martian_stone": {
+      "textures": "textures/blocks/cosmos/martian_stone"
+    },
+    "cosmos_mercurian_basalt": {
+      "textures": "textures/blocks/cosmos/mercurian_basalt"
+    },
+    "cosmos_mercurian_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/mercurian_basalt_bricks"
+    },
+    "cosmos_mercurian_basalt_pillar_side": {
+      "textures": "textures/blocks/cosmos/mercurian_basalt_pillar_side"
+    },
+    "cosmos_mercurian_basalt_pillar_top": {
+      "textures": "textures/blocks/cosmos/mercurian_basalt_pillar_top"
+    },
+    "cosmos_mercurian_regolith": {
+      "textures": "textures/blocks/cosmos/mercurian_regolith"
+    },
+    "cosmos_mercurian_regolith_bricks": {
+      "textures": "textures/blocks/cosmos/mercurian_regolith_bricks"
+    },
+    "cosmos_mercurian_regolith_pillar_side": {
+      "textures": "textures/blocks/cosmos/mercurian_regolith_pillar_side"
+    },
+    "cosmos_mercurian_regolith_pillar_top": {
+      "textures": "textures/blocks/cosmos/mercurian_regolith_pillar_top"
+    },
+    "cosmos_mercurian_stone": {
+      "textures": "textures/blocks/cosmos/mercurian_stone"
+    },
+    "cosmos_mercurian_stone_bricks": {
+      "textures": "textures/blocks/cosmos/mercurian_stone_bricks"
+    },
+    "cosmos_mercurian_stone_pillar_side": {
+      "textures": "textures/blocks/cosmos/mercurian_stone_pillar_side"
+    },
+    "cosmos_mercurian_stone_pillar_top": {
+      "textures": "textures/blocks/cosmos/mercurian_stone_pillar_top"
+    },
+    "cosmos_nickel_block": {
+      "textures": "textures/blocks/cosmos/nickel_block"
+    },
+    "cosmos_nickel_plating": {
+      "textures": "textures/blocks/cosmos/nickel_plating"
+    },
+    "cosmos_nickel_shielding": {
+      "textures": "textures/blocks/cosmos/nickel_shielding"
+    },
+    "cosmos_nickel_tiles": {
+      "textures": "textures/blocks/cosmos/nickel_tiles"
+    },
+    "cosmos_ochre_regolith": {
+      "textures": "textures/blocks/cosmos/ochre_regolith"
+    },
+    "cosmos_oxidized_hematite": {
+      "textures": "textures/blocks/cosmos/oxidized_hematite"
+    },
+    "cosmos_packed_lunar_stone": {
+      "textures": "textures/blocks/cosmos/packed_lunar_stone"
+    },
+    "cosmos_packed_red_snow": {
+      "textures": "textures/blocks/cosmos/packed_red_snow"
+    },
+    "cosmos_pitted_steel_block": {
+      "textures": "textures/blocks/cosmos/pitted_steel_block"
+    },
+    "cosmos_polished_ashstone": {
+      "textures": "textures/blocks/cosmos/polished_ashstone"
+    },
+    "cosmos_polished_blisterstone": {
+      "textures": "textures/blocks/cosmos/polished_blisterstone"
+    },
+    "cosmos_polished_brash_ice": {
+      "textures": "textures/blocks/cosmos/polished_brash_ice"
+    },
+    "cosmos_polished_breccia": {
+      "textures": "textures/blocks/cosmos/polished_breccia"
+    },
+    "cosmos_polished_fractured_basalt": {
+      "textures": "textures/blocks/cosmos/polished_fractured_basalt"
+    },
+    "cosmos_polished_lunar_regolith": {
+      "textures": "textures/blocks/cosmos/polished_lunar_regolith"
+    },
+    "cosmos_polished_lunar_stone": {
+      "textures": "textures/blocks/cosmos/polished_lunar_stone"
+    },
+    "cosmos_polished_mercurian_basalt": {
+      "textures": "textures/blocks/cosmos/polished_mercurian_basalt"
+    },
+    "cosmos_polished_mercurian_regolith": {
+      "textures": "textures/blocks/cosmos/polished_mercurian_regolith"
+    },
+    "cosmos_polished_mercurian_stone": {
+      "textures": "textures/blocks/cosmos/polished_mercurian_stone"
+    },
+    "cosmos_polished_nickel": {
+      "textures": "textures/blocks/cosmos/polished_nickel"
+    },
+    "cosmos_polished_venusian_basalt": {
+      "textures": "textures/blocks/cosmos/polished_venusian_basalt"
+    },
+    "cosmos_pure_charged_quartz_base_bottom": {
+      "textures": "textures/blocks/cosmos/pure_charged_quartz_base_bottom"
+    },
+    "cosmos_pure_charged_quartz_base_side": {
+      "textures": "textures/blocks/cosmos/pure_charged_quartz_base_side"
+    },
+    "cosmos_pure_charged_quartz_base_top": {
+      "textures": "textures/blocks/cosmos/pure_charged_quartz_base_top"
+    },
+    "cosmos_pure_charged_quartz_block": {
+      "textures": "textures/blocks/cosmos/pure_charged_quartz_block"
+    },
+    "cosmos_pure_charged_quartz_fragment": {
+      "textures": "textures/blocks/cosmos/pure_charged_quartz_fragment"
+    },
+    "cosmos_pure_charged_quartz_fragment_base": {
+      "textures": "textures/blocks/cosmos/pure_charged_quartz_fragment_base"
+    },
+    "cosmos_pyroclastic_stone": {
+      "textures": "textures/blocks/cosmos/pyroclastic_stone"
+    },
+    "cosmos_raw_nickel_block": {
+      "textures": "textures/blocks/cosmos/raw_nickel_block"
+    },
+    "cosmos_red_snow": {
+      "textures": "textures/blocks/cosmos/red_snow"
+    },
+    "cosmos_redrock": {
+      "textures": "textures/blocks/cosmos/redrock"
+    },
+    "cosmos_redstone_powder": {
+      "textures": "textures/blocks/cosmos/redstone_powder"
+    },
+    "cosmos_redstone_rich_martian_cobblestone": {
+      "textures": "textures/blocks/cosmos/redstone_rich_martian_cobblestone"
+    },
+    "cosmos_riveted_steel_block": {
+      "textures": "textures/blocks/cosmos/riveted_steel_block"
+    },
+    "cosmos_rubitite": {
+      "textures": "textures/blocks/cosmos/rubitite"
+    },
+    "cosmos_rust_shale": {
+      "textures": "textures/blocks/cosmos/rust_shale"
+    },
+    "cosmos_rusted_tuff": {
+      "textures": "textures/blocks/cosmos/rusted_tuff"
+    },
+    "cosmos_scorched_dust": {
+      "textures": "textures/blocks/cosmos/scorched_dust"
+    },
+    "cosmos_scorched_stone": {
+      "textures": "textures/blocks/cosmos/scorched_stone"
+    },
+    "cosmos_seared_stone": {
+      "textures": "textures/blocks/cosmos/seared_stone"
+    },
+    "cosmos_shattered_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/shattered_basalt_bricks"
+    },
+    "cosmos_shattered_basalt_tiles": {
+      "textures": "textures/blocks/cosmos/shattered_basalt_tiles"
+    },
+    "cosmos_slagslate": {
+      "textures": "textures/blocks/cosmos/slagslate"
+    },
+    "cosmos_slagslate_bricks": {
+      "textures": "textures/blocks/cosmos/slagslate_bricks"
+    },
+    "cosmos_slagslate_iron_ore": {
+      "textures": "textures/blocks/cosmos/slagslate_iron_ore"
+    },
+    "cosmos_slagslate_nickel_ore": {
+      "textures": "textures/blocks/cosmos/slagslate_nickel_ore"
+    },
+    "cosmos_slagslate_tiles": {
+      "textures": "textures/blocks/cosmos/slagslate_tiles"
+    },
+    "cosmos_slagslate_titanium_ore": {
+      "textures": "textures/blocks/cosmos/slagslate_titanium_ore"
+    },
+    "cosmos_sleet_ice": {
+      "textures": "textures/blocks/cosmos/sleet_ice"
+    },
+    "cosmos_smooth_volcanic_sandstone": {
+      "textures": "textures/blocks/cosmos/smooth_volcanic_sandstone"
+    },
+    "cosmos_soft_ice": {
+      "textures": "textures/blocks/cosmos/soft_ice"
+    },
+    "cosmos_soft_ice_bricks": {
+      "textures": "textures/blocks/cosmos/soft_ice_bricks"
+    },
+    "cosmos_steel_block": {
+      "textures": "textures/blocks/cosmos/steel_block"
+    },
+    "cosmos_steel_scaffolding": {
+      "textures": "textures/blocks/cosmos/steel_scaffolding"
+    },
+    "cosmos_umber_basalt": {
+      "textures": "textures/blocks/cosmos/umber_basalt"
+    },
+    "cosmos_umber_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/umber_basalt_bricks"
+    },
+    "cosmos_umber_basalt_pillar_side": {
+      "textures": "textures/blocks/cosmos/umber_basalt_pillar_side"
+    },
+    "cosmos_umber_basalt_pillar_top": {
+      "textures": "textures/blocks/cosmos/umber_basalt_pillar_top"
+    },
+    "cosmos_umber_iron_ore": {
+      "textures": "textures/blocks/cosmos/umber_iron_ore"
+    },
+    "cosmos_umber_nickel_ore": {
+      "textures": "textures/blocks/cosmos/umber_nickel_ore"
+    },
+    "cosmos_umber_titanium_ore": {
+      "textures": "textures/blocks/cosmos/umber_titanium_ore"
+    },
+    "cosmos_venusian_basalt": {
+      "textures": "textures/blocks/cosmos/venusian_basalt"
+    },
+    "cosmos_venusian_basalt_bricks": {
+      "textures": "textures/blocks/cosmos/venusian_basalt_bricks"
+    },
+    "cosmos_venusian_basalt_pillar_side": {
+      "textures": "textures/blocks/cosmos/venusian_basalt_pillar_side"
+    },
+    "cosmos_venusian_basalt_pillar_top": {
+      "textures": "textures/blocks/cosmos/venusian_basalt_pillar_top"
+    },
+    "cosmos_volcanic_sand": {
+      "textures": "textures/blocks/cosmos/volcanic_sand"
+    },
+    "cosmos_volcanic_sandstone": {
+      "textures": "textures/blocks/cosmos/volcanic_sandstone"
+    },
+    "cosmos_weathered_hematite": {
+      "textures": "textures/blocks/cosmos/weathered_hematite"
+    }
+  }
+}

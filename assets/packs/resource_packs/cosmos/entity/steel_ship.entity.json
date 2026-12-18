@@ -1,0 +1,20 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "cosmos:steel_ship",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/cosmos/steel_ship"
+      },
+      "geometry": {
+        "default": "geometry.cosmos.steel_ship"
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}

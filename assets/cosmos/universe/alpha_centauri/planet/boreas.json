@@ -1,0 +1,56 @@
+{
+  "name": "Boreas",
+  "type": "NORMAL",
+  "parent": "alpha_centauri/star/proxima",
+  "dimension": {
+    "id": "cosmos:boreas",
+    "gravity": 0.9,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [35000, 0, 0],
+    "rotation": [2, 1, 5],
+    "scale": 950
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/alpha_centauri/boreas/albedo.png",
+    "specular": "cosmos:textures/universe/system/alpha_centauri/boreas/specular.png",
+    "normal": "cosmos:textures/universe/system/alpha_centauri/boreas/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.08
+  },
+  "atmosphere": {
+    "falloff": 12.62,
+    "scatter": 26.3,
+    "thickness": 1,
+    "wavelength": [533, 427, 426]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Planet",
+    "type": "Icy",
+    "composition": "Rocky",
+    "life": 0,
+    "temperature": -430
+  }
+}

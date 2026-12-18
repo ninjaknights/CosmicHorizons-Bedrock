@@ -1,0 +1,24 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cosmos:charged_quartz_fragment"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "Q",
+      "Q"
+    ],
+    "key": {
+      "Q": {
+        "item": "cosmos:charged_quartz"
+      }
+    },
+    "result": {
+      "item": "cosmos:charged_quartz_fragment",
+      "count": 1
+    }
+  }
+}

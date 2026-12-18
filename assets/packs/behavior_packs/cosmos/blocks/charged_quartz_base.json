@@ -1,0 +1,52 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:charged_quartz_base",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 1.5
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/charged_quartz_base.json",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "cosmos_charged_quartz_base_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "cosmos_charged_quartz_base_bottom",
+          "render_method": "opaque"
+        },
+        "north": {
+          "texture": "cosmos_charged_quartz_base_side",
+          "render_method": "opaque"
+        },
+        "south": {
+          "texture": "cosmos_charged_quartz_base_side",
+          "render_method": "opaque"
+        },
+        "east": {
+          "texture": "cosmos_charged_quartz_base_side",
+          "render_method": "opaque"
+        },
+        "west": {
+          "texture": "cosmos_charged_quartz_base_side",
+          "render_method": "opaque"
+        },
+        "*": {
+          "texture": "cosmos_charged_quartz_base_side",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

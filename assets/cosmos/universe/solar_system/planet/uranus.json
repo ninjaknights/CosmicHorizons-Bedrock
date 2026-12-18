@@ -1,0 +1,70 @@
+{
+  "name": "Uranus",
+  "type": "GAS",
+  "parent": "solar_system/star/sun",
+  "dimension": {
+    "id": "cosmos:uranus",
+    "gravity": 0.89,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere_uv",
+      "realio": "realio:shape/sphere_uv",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [254650, 0, 117200],
+    "rotation": [0, 97, 75],
+    "scale": 3300
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/uranus/albedo.png",
+    "flow": "cosmos:textures/universe/system/solar_system/uranus/flow.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.07
+  },
+  "atmosphere": {
+    "falloff": 15.35,
+    "scatter": 36.8,
+    "thickness": 1,
+    "wavelength": [740, 500, 440]
+  },
+  "rings": [
+    {
+      "name": "A",
+      "rotation": [0, 97, 75],
+      "scale": [5000, 6400],
+      "texture": "cosmos:textures/universe/system/solar_system/uranus/ring.png",
+      "particle": {
+        "count": 55000,
+        "size": 24,
+        "height": 22,
+        "lod": 5000,
+        "texture": "cosmos:textures/universe/system/solar_system/uranus/particle.png"
+      }
+    }
+  ],
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [0, 0, 0]
+    },
+    "skybox": {
+      "rotation": [0, 0, 0],
+      "speed": [0, 0, 0],
+      "fade": "NEVER",
+      "meteors": false
+    }
+  },
+  "info": {
+    "classification": "Gas Giant",
+    "type": "Stormy",
+    "composition": "Hydrogen-Helium",
+    "life": 0,
+    "temperature": -195
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:brash_ice_bricks",
+      "menu_category": {
+        "category": "construction"
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 10.0
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/brash_ice_bricks.json",
+      "minecraft:map_color": "#a0a0ff",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cosmos_brash_ice_bricks",
+          "render_method": "opaque"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:ore",
+  "config": {
+    "targets": [
+      {
+        "target": {
+          "predicate_type": "minecraft:blockstate_match",
+          "block_state": {
+            "Name": "cosmos:slagslate"
+          }
+        },
+        "state": {
+          "Name": "cosmos:slagslate_nickel_ore"
+        }
+      }
+    ],
+    "size": 6,
+    "discard_chance_on_air_exposure": 0
+  }
+}

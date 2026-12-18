@@ -1,0 +1,20 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:steel_ingot"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "ingredients": [
+      {
+        "item": "cosmos:steel_block"
+      }
+    ],
+    "result": {
+      "item": "cosmos:steel_ingot",
+      "count": 9
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:nickel_ingot_from_smelting_umber_nickel_ore"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "cosmos:umber_nickel_ore",
+    "output": "cosmos:nickel_ingot"
+  }
+}

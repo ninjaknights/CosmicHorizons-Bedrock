@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:moon/has_deepslate_ore",
+  "features": "cosmos:moon/deepslate_ore_placed",
+  "step": "underground_ores"
+}

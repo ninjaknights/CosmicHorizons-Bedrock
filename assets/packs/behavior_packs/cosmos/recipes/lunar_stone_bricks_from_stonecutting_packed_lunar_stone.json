@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:lunar_stone_bricks_from_stonecutting_packed_lunar_stone"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:packed_lunar_stone"
+      }
+    ],
+    "result": {
+      "item": "cosmos:lunar_stone_bricks",
+      "count": 1
+    }
+  }
+}

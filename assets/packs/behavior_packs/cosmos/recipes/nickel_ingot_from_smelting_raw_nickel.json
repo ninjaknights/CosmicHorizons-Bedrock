@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:nickel_ingot_from_smelting_raw_nickel"
+    },
+    "tags": [
+      "furnace"
+    ],
+    "input": "cosmos:raw_nickel",
+    "output": "cosmos:nickel_ingot"
+  }
+}

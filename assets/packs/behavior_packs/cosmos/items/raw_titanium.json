@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cosmos:raw_titanium",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cosmos_raw_titanium",
+      "minecraft:display_name": {
+        "value": "item.cosmos.raw_titanium.name"
+      }
+    }
+  }
+}

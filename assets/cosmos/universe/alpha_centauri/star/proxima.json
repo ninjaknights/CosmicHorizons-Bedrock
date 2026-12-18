@@ -1,0 +1,15 @@
+{
+  "name": "Proxima",
+  "type": "TEMP",
+  "parent": "alpha_centauri/star/rigil_kentaurus",
+  "temperature": 1000,
+  "model": {
+    "position" : [0, 0, 0],
+    "rotation" : [-7, -14, 18],
+    "scale" : 4000
+  },
+  "info":{
+    "class": "M",
+    "luminosity ": 7
+  }
+}

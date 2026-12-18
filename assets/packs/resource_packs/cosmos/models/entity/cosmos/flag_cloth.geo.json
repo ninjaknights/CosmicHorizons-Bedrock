@@ -1,0 +1,398 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.cosmos.flag_cloth",
+        "texture_width": 32,
+        "texture_height": 8,
+        "visible_bounds_width": 3,
+        "visible_bounds_height": 3,
+        "visible_bounds_offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "turn",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "tilt",
+          "parent": "turn",
+          "pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "row0",
+          "parent": "tilt",
+          "pivot": [
+            0.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                0.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    0,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    30,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row1",
+          "parent": "row0",
+          "pivot": [
+            2.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                2.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    2,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    28,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row2",
+          "parent": "row1",
+          "pivot": [
+            4.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                4.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    4,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    26,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row3",
+          "parent": "row2",
+          "pivot": [
+            6.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                6.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    6,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    24,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row4",
+          "parent": "row3",
+          "pivot": [
+            8.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    8,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    22,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row5",
+          "parent": "row4",
+          "pivot": [
+            10.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                10.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    10,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    20,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row6",
+          "parent": "row5",
+          "pivot": [
+            12.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                12.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    12,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    18,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        },
+        {
+          "name": "row7",
+          "parent": "row6",
+          "pivot": [
+            14.9,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                14.9,
+                -4,
+                0
+              ],
+              "size": [
+                2,
+                8,
+                0
+              ],
+              "uv": {
+                "south": {
+                  "uv": [
+                    14,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                },
+                "north": {
+                  "uv": [
+                    16,
+                    0
+                  ],
+                  "uv_size": [
+                    2,
+                    8
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

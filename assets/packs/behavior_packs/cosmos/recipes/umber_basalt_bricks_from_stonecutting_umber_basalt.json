@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:umber_basalt_bricks_from_stonecutting_umber_basalt"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:umber_basalt"
+      }
+    ],
+    "result": {
+      "item": "cosmos:umber_basalt_bricks",
+      "count": 1
+    }
+  }
+}

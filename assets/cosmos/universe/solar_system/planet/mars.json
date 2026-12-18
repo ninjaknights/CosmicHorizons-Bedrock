@@ -1,0 +1,123 @@
+{
+  "name": "Mars",
+  "type": "NORMAL",
+  "parent": "solar_system/star/sun",
+  "dimension": {
+    "id": "cosmos:mars",
+    "gravity": 0.38,
+    "horizon": 1000
+  },
+  "model": {
+    "shard": {
+      "cosmos": "cosmos:shape/cube",
+      "spheromatic": "spheromatic:shape/sphere",
+      "realio": "realio:shape/sphere",
+      "vanillite": "cosmos:shape/cube"
+    },
+    "position": [17000, 0, 110000],
+    "rotation": [0, 5, 2],
+    "scale": 490
+  },
+  "textures": {
+    "albedo": "cosmos:textures/universe/system/solar_system/mars/albedo.png",
+    "specular": "cosmos:textures/universe/system/solar_system/mars/specular.png",
+    "normal": "cosmos:textures/universe/system/solar_system/mars/normal.png"
+  },
+  "emission": {
+    "day": true,
+    "night": false,
+    "strength": 0.25
+  },
+  "atmosphere": {
+    "falloff": 8.68,
+    "scatter": 23.4,
+    "thickness": 1,
+    "wavelength": [400, 575, 700]
+  },
+  "sky": {
+    "rotation": {
+      "planet": [0, 0, 0],
+      "ring": [70, 0, 25]
+    },
+    "skybox": {
+      "rotation": [-15, 10, 15],
+      "speed": [0, 0.3, 1],
+      "fade": "DAY",
+      "meteors": true
+    },
+    "atmosphere": {
+      "day": [0.650, 0.400, 0.200],
+      "night": [0.000, 0.000, 0.000],
+      "glow": [0.472, 0.722, 0.815],
+      "haze": [0.891, 0.476, 0.314],
+      "density": 1.5
+    },
+    "bodies": [
+      {
+        "object": "solar_system/star/sun",
+        "scale": 1,
+        "rotation": [10, 20, 5],
+        "orbit": {
+          "rotation": [0, 0, 0],
+          "speed": [0, 0, 1],
+          "distance": 5.3
+        }
+      },
+      {
+        "object": "solar_system/planet/earth",
+        "scale": 0.836,
+        "rotation": [-9, 15, -19],
+        "orbit": {
+          "rotation": [0, -34, 67],
+          "speed": [0, 0, 1],
+          "distance": 8.5
+        }
+      },
+      {
+        "object": "solar_system/planet/saturn",
+        "scale": 0.714,
+        "rotation": [10, 35, 25],
+        "orbit": {
+          "rotation": [-54, -29, 0],
+          "speed": [0, 0, 1],
+          "distance": 9
+        }
+      }
+    ]
+  },
+  "weather": {
+    "aurora": {
+      "top": [0.0, 0.0, 0.0],
+      "upper": [0.0, 0.15, 0.3],
+      "mid": [0.0, 0.55, 0.35],
+      "bottom": [0.1, 0.9, 0.45],
+      "gradient": 0.04,
+      "biomes": [
+        "cosmos:mars/polar_flats"
+      ]
+    },
+    "meteor": {
+      "shower": 0.11,
+      "crash": 0.058,
+      "timer": 2800,
+      "bunches": 3,
+      "bunchSize": 2,
+      "randoms": 6,
+      "atmosphere": true
+    },
+    "storm": {
+      "twister": 0.095,
+      "tornado": 0.061,
+      "thunder": 0.027,
+      "color": [1.562, 0.846, 0.277],
+      "timer": 3000
+    }
+  },
+  "info": {
+    "classification": "Planet",
+    "type": "Barren",
+    "composition": "Rocky",
+    "life": 0.001,
+    "temperature": -63
+  }
+}

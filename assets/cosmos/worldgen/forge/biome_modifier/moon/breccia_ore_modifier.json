@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:moon/has_breccia_ore",
+  "features": "cosmos:moon/breccia_ore_placed",
+  "step": "underground_ores"
+}

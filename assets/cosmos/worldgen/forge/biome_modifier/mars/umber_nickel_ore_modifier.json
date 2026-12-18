@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:mars/has_mars_nickel_ore",
+  "features": "cosmos:mars/umber_nickel_ore_placed",
+  "step": "underground_ores"
+}

@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cosmos:roasting_stick",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cosmos_roasting_stick",
+      "minecraft:display_name": {
+        "value": "item.cosmos.roasting_stick.name"
+      },
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

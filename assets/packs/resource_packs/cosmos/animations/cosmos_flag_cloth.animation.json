@@ -1,0 +1,80 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.cosmos.flag_cloth.wave": {
+      "loop": true,
+      "bones": {
+        "turn": {
+          "rotation": [
+            0,
+            "v.alpha - q.body_y_rotation",
+            0
+          ]
+        },
+        "tilt": {
+          "rotation": [
+            "v.tilt",
+            0,
+            0
+          ]
+        },
+        "row0": {
+          "rotation": [
+            0,
+            "v.g0",
+            0
+          ]
+        },
+        "row1": {
+          "rotation": [
+            0,
+            "v.g1 - v.g0",
+            0
+          ]
+        },
+        "row2": {
+          "rotation": [
+            0,
+            "v.g2 - v.g1",
+            0
+          ]
+        },
+        "row3": {
+          "rotation": [
+            0,
+            "v.g3 - v.g2",
+            0
+          ]
+        },
+        "row4": {
+          "rotation": [
+            0,
+            "v.g4 - v.g3",
+            0
+          ]
+        },
+        "row5": {
+          "rotation": [
+            0,
+            "v.g5 - v.g4",
+            0
+          ]
+        },
+        "row6": {
+          "rotation": [
+            0,
+            "v.g6 - v.g5",
+            0
+          ]
+        },
+        "row7": {
+          "rotation": [
+            0,
+            "v.g7 - v.g6",
+            0
+          ]
+        }
+      }
+    }
+  }
+}

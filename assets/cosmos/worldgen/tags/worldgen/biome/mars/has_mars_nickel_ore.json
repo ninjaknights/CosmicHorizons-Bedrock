@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "cosmos:mars/martian_cavities",
+    "cosmos:mars/lava_tubes",
+    "cosmos:mars/polar_caverns"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "cosmos:steel_ball_yellow"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "pattern": [
+      "SSS",
+      "GLG",
+      "SSS"
+    ],
+    "key": {
+      "G": {
+        "item": "minecraft:yellow_stained_glass"
+      },
+      "L": {
+        "item": "minecraft:glowstone"
+      },
+      "S": {
+        "item": "cosmos:steel_ingot"
+      }
+    },
+    "result": {
+      "item": "cosmos:steel_ball_yellow",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "cosmos:cracked_breccia_bricks_from_stonecutting_breccia"
+    },
+    "tags": [
+      "stonecutter"
+    ],
+    "priority": 0,
+    "ingredients": [
+      {
+        "item": "cosmos:breccia"
+      }
+    ],
+    "result": {
+      "item": "cosmos:cracked_breccia_bricks",
+      "count": 1
+    }
+  }
+}

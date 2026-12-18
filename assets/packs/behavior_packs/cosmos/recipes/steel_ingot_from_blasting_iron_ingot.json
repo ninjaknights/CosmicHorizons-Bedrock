@@ -1,0 +1,13 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "cosmos:steel_ingot_from_blasting_iron_ingot"
+    },
+    "tags": [
+      "blast_furnace"
+    ],
+    "input": "minecraft:iron_ingot",
+    "output": "cosmos:steel_ingot"
+  }
+}

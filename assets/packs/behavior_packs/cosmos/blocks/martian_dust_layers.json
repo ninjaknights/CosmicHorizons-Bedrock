@@ -1,0 +1,370 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:martian_dust_layers",
+      "menu_category": {
+        "category": "construction"
+      },
+      "states": {
+        "cosmos:layers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 0.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 0.5
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/martian_dust_layers.json",
+      "minecraft:map_color": "#993333",
+      "tag:minecraft:is_shovel_item_destructible": {},
+      "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height2",
+      "minecraft:material_instances": {
+        "cosmos_martian_dust": {
+          "texture": "cosmos_martian_dust",
+          "render_method": "alpha_test"
+        },
+        "*": {
+          "texture": "cosmos_martian_dust",
+          "render_method": "alpha_test"
+        }
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -8.0,
+          0.0,
+          -8.0
+        ],
+        "size": [
+          16.0,
+          2.0,
+          16.0
+        ]
+      },
+      "minecraft:collision_box": false,
+      "minecraft:light_dampening": 0
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('cosmos:layers') == 1",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height2",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              2.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": false
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 2",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height4",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              4.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              2,
+              16.0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 3",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height6",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              6.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              4,
+              16.0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 4",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height8",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              8.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              6,
+              16.0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 5",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height10",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              10.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              8,
+              16.0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 6",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height12",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              12.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              10,
+              16.0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 7",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height14",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              14.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              12,
+              16.0
+            ]
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:layers') == 8",
+        "components": {
+          "minecraft:geometry": "geometry.cosmos.martian_dust_layers_height16",
+          "minecraft:material_instances": {
+            "cosmos_martian_dust": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            },
+            "*": {
+              "texture": "cosmos_martian_dust",
+              "render_method": "alpha_test"
+            }
+          },
+          "minecraft:selection_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              16.0,
+              16.0
+            ]
+          },
+          "minecraft:collision_box": {
+            "origin": [
+              -8.0,
+              0.0,
+              -8.0
+            ],
+            "size": [
+              16.0,
+              14,
+              16.0
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

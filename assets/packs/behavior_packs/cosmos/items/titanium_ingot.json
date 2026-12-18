@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "cosmos:titanium_ingot",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "cosmos_titanium_ingot",
+      "minecraft:display_name": {
+        "value": "item.cosmos.titanium_ingot.name"
+      }
+    }
+  }
+}

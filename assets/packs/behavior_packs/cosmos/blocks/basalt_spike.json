@@ -1,0 +1,147 @@
+{
+  "format_version": "1.21.70",
+  "minecraft:block": {
+    "description": {
+      "identifier": "cosmos:basalt_spike",
+      "menu_category": {
+        "category": "nature"
+      },
+      "states": {
+        "cosmos:facing": [
+          "up",
+          "down"
+        ],
+        "cosmos:part": [
+          "single",
+          "lower",
+          "upper"
+        ]
+      }
+    },
+    "components": {
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 1.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 10.0
+      },
+      "minecraft:loot": "loot_tables/blocks/cosmos/basalt_spike.json",
+      "minecraft:map_color": "#993333",
+      "tag:minecraft:is_pickaxe_item_destructible": {},
+      "minecraft:geometry": "geometry.cosmos.cross",
+      "minecraft:collision_box": {
+        "origin": [
+          -3,
+          0,
+          -3
+        ],
+        "size": [
+          6,
+          16,
+          6
+        ]
+      },
+      "minecraft:selection_box": {
+        "origin": [
+          -3,
+          0,
+          -3
+        ],
+        "size": [
+          6,
+          16,
+          6
+        ]
+      },
+      "minecraft:light_dampening": 0,
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "cosmos_basalt_spike_down_upper",
+          "render_method": "alpha_test",
+          "face_dimming": false,
+          "ambient_occlusion": false
+        }
+      }
+    },
+    "permutations": [
+      {
+        "condition": "q.block_state('cosmos:facing') == 'down' && q.block_state('cosmos:part') == 'lower'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "cosmos_basalt_spike_down_upper",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 'down' && q.block_state('cosmos:part') == 'single'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "cosmos_basalt_spike_down",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 'down' && q.block_state('cosmos:part') == 'upper'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "cosmos_basalt_spike_down_lower",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 'up' && q.block_state('cosmos:part') == 'lower'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "cosmos_basalt_spike_up_lower",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 'up' && q.block_state('cosmos:part') == 'single'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "cosmos_basalt_spike_up",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      },
+      {
+        "condition": "q.block_state('cosmos:facing') == 'up' && q.block_state('cosmos:part') == 'upper'",
+        "components": {
+          "minecraft:material_instances": {
+            "*": {
+              "texture": "cosmos_basalt_spike_up_upper",
+              "render_method": "alpha_test",
+              "face_dimming": false,
+              "ambient_occlusion": false
+            }
+          }
+        }
+      }
+    ]
+  }
+}

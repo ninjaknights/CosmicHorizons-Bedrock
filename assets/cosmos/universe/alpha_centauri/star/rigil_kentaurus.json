@@ -1,0 +1,15 @@
+{
+  "name": "Rigil Kentaurus",
+  "type": "TEMP",
+  "parent": "alpha_centauri",
+  "temperature": 6600,
+  "model": {
+    "position" : [-4200, 0, 281000],
+    "rotation" : [9, 10, 11],
+    "scale" : 11500
+  },
+  "info":{
+    "class": "F",
+    "luminosity ": 5
+  }
+}

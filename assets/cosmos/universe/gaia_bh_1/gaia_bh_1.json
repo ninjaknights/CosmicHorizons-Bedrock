@@ -1,0 +1,18 @@
+{
+  "name": "Gaia BH 1",
+  "type": "PRE",
+  "dimension": {
+    "id": "cosmos:gaia_bh_1",
+    "gravity": 0.0
+  },
+  "skybox": {
+    "type": "PRE",
+    "class": "CLASSIC",
+    "seed": 84,
+    "core_color": [1.0, 0.98, 0.9],
+    "middle_color": [0.74, 0.65, 0.8],
+    "edge_color": [0.25, 0.35, 0.6],
+    "distance": 0.47
+  },
+  "light_color": [0.84,1.1,1.223]
+}

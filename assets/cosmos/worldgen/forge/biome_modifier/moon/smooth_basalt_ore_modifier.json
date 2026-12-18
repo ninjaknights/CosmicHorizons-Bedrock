@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#cosmos:moon/has_smooth_basalt_ore",
+  "features": "cosmos:moon/smooth_basalt_ore_placed",
+  "step": "underground_ores"
+}

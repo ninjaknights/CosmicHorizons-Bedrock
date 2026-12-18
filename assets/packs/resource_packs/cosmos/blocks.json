@@ -1,0 +1,495 @@
+{
+  "format_version": "1.21.40",
+  "cosmos:anorthite": {
+    "sound": "bone_block"
+  },
+  "cosmos:ash_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:ashstone": {
+    "sound": "stone"
+  },
+  "cosmos:ashstone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:ashstone_pillar": {
+    "sound": "stone"
+  },
+  "cosmos:basalt_gold_ore": {
+    "sound": "basalt"
+  },
+  "cosmos:basalt_iron_ore": {
+    "sound": "basalt"
+  },
+  "cosmos:basalt_spike": {
+    "sound": "basalt"
+  },
+  "cosmos:basalt_titanium_ore": {
+    "sound": "basalt"
+  },
+  "cosmos:blastproof_glass": {
+    "sound": "glass"
+  },
+  "cosmos:blisterstone": {
+    "sound": "stone"
+  },
+  "cosmos:blisterstone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:blisterstone_pillar": {
+    "sound": "stone"
+  },
+  "cosmos:bloodslate": {
+    "sound": "deepslate"
+  },
+  "cosmos:brash_ice": {
+    "sound": "glass"
+  },
+  "cosmos:brash_ice_bricks": {
+    "sound": "glass"
+  },
+  "cosmos:brash_ice_pillar": {
+    "sound": "glass"
+  },
+  "cosmos:breccia": {
+    "sound": "basalt"
+  },
+  "cosmos:breccia_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:breccia_pillar": {
+    "sound": "basalt"
+  },
+  "cosmos:carbon": {
+    "sound": "deepslate"
+  },
+  "cosmos:charged_quartz_base": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:charged_quartz_block": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:charged_quartz_fragment": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:charged_quartz_fragment_base": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:chiseled_ashstone": {
+    "sound": "stone"
+  },
+  "cosmos:chiseled_blisterstone": {
+    "sound": "stone"
+  },
+  "cosmos:chiseled_brash_ice": {
+    "sound": "glass"
+  },
+  "cosmos:chiseled_breccia": {
+    "sound": "basalt"
+  },
+  "cosmos:chiseled_fractured_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:chiseled_lunar_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:chiseled_lunar_stone": {
+    "sound": "stone"
+  },
+  "cosmos:chiseled_mercurian_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:chiseled_mercurian_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:chiseled_mercurian_stone": {
+    "sound": "stone"
+  },
+  "cosmos:chiseled_nickel": {
+    "sound": "metal"
+  },
+  "cosmos:chiseled_venusian_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:chiseled_volcanic_sandstone": {
+    "sound": "stone"
+  },
+  "cosmos:cracked_ashstone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:cracked_blisterstone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:cracked_brash_ice": {
+    "sound": "glass"
+  },
+  "cosmos:cracked_brash_ice_bricks": {
+    "sound": "glass"
+  },
+  "cosmos:cracked_breccia_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:cracked_lunar_regolith_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:cracked_lunar_stone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:cracked_mercurian_basalt_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:cracked_mercurian_regolith_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:cracked_mercurian_stone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:cracked_venusian_basalt_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:crushed_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:cut_steel_block": {
+    "sound": "copper"
+  },
+  "cosmos:cut_volcanic_sandstone": {
+    "sound": "stone"
+  },
+  "cosmos:dense_ice": {
+    "sound": "glass"
+  },
+  "cosmos:dry_ice": {
+    "sound": "glass"
+  },
+  "cosmos:ferric_husk": {
+    "sound": "stone"
+  },
+  "cosmos:ferric_stone": {
+    "sound": "stone"
+  },
+  "cosmos:flag": {
+    "sound": "metal"
+  },
+  "cosmos:flag_top": {
+    "sound": "metal"
+  },
+  "cosmos:flaking_slagslate": {
+    "sound": "deepslate"
+  },
+  "cosmos:folded_steel_block": {
+    "sound": "copper"
+  },
+  "cosmos:fractured_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:fractured_basalt_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:fractured_basalt_pillar": {
+    "sound": "basalt"
+  },
+  "cosmos:fractured_basalt_tiles": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:frosted_slagslate": {
+    "sound": "deepslate"
+  },
+  "cosmos:graphite": {
+    "sound": "stone"
+  },
+  "cosmos:grooved_steel_block": {
+    "sound": "copper"
+  },
+  "cosmos:hematite": {
+    "sound": "stone"
+  },
+  "cosmos:iron_rich_deepslate": {
+    "sound": "deepslate"
+  },
+  "cosmos:iron_slitstone": {
+    "sound": "nether_gold_ore"
+  },
+  "cosmos:iron_veinstone": {
+    "sound": "netherrack"
+  },
+  "cosmos:jagged_slagslate": {
+    "sound": "pointed_dripstone"
+  },
+  "cosmos:lunar_cobblestone": {
+    "sound": "stone"
+  },
+  "cosmos:lunar_dust": {
+    "sound": "sand"
+  },
+  "cosmos:lunar_gold_ore": {
+    "sound": "stone"
+  },
+  "cosmos:lunar_iron_ore": {
+    "sound": "stone"
+  },
+  "cosmos:lunar_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:lunar_regolith_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:lunar_regolith_pillar": {
+    "sound": "bone_block"
+  },
+  "cosmos:lunar_rubble": {
+    "sound": "deepslate"
+  },
+  "cosmos:lunar_stone": {
+    "sound": "stone"
+  },
+  "cosmos:lunar_stone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:lunar_stone_pillar": {
+    "sound": "stone"
+  },
+  "cosmos:martian_clay": {
+    "sound": "gravel"
+  },
+  "cosmos:martian_cobblestone": {
+    "sound": "stone"
+  },
+  "cosmos:martian_dust": {
+    "sound": "sand"
+  },
+  "cosmos:martian_dust_layers": {
+    "sound": "sand"
+  },
+  "cosmos:martian_gabbro": {
+    "sound": "stone"
+  },
+  "cosmos:martian_scoria": {
+    "sound": "stone"
+  },
+  "cosmos:martian_sculpture": {
+    "sound": "stone"
+  },
+  "cosmos:martian_stone": {
+    "sound": "stone"
+  },
+  "cosmos:mercurian_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:mercurian_basalt_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:mercurian_basalt_pillar": {
+    "sound": "basalt"
+  },
+  "cosmos:mercurian_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:mercurian_regolith_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:mercurian_regolith_pillar": {
+    "sound": "bone_block"
+  },
+  "cosmos:mercurian_stone": {
+    "sound": "stone"
+  },
+  "cosmos:mercurian_stone_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:mercurian_stone_pillar": {
+    "sound": "stone"
+  },
+  "cosmos:nickel_block": {
+    "sound": "metal"
+  },
+  "cosmos:nickel_plating": {
+    "sound": "metal"
+  },
+  "cosmos:nickel_shielding": {
+    "sound": "metal"
+  },
+  "cosmos:nickel_tiles": {
+    "sound": "metal"
+  },
+  "cosmos:ochre_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:oxidized_hematite": {
+    "sound": "stone"
+  },
+  "cosmos:packed_lunar_stone": {
+    "sound": "stone"
+  },
+  "cosmos:packed_red_snow": {
+    "sound": "snow"
+  },
+  "cosmos:pitted_steel_block": {
+    "sound": "copper"
+  },
+  "cosmos:polished_ashstone": {
+    "sound": "stone"
+  },
+  "cosmos:polished_blisterstone": {
+    "sound": "stone"
+  },
+  "cosmos:polished_brash_ice": {
+    "sound": "glass"
+  },
+  "cosmos:polished_breccia": {
+    "sound": "basalt"
+  },
+  "cosmos:polished_fractured_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:polished_lunar_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:polished_lunar_stone": {
+    "sound": "stone"
+  },
+  "cosmos:polished_mercurian_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:polished_mercurian_regolith": {
+    "sound": "bone_block"
+  },
+  "cosmos:polished_mercurian_stone": {
+    "sound": "stone"
+  },
+  "cosmos:polished_nickel": {
+    "sound": "metal"
+  },
+  "cosmos:polished_venusian_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:pure_charged_quartz_base": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:pure_charged_quartz_block": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:pure_charged_quartz_fragment": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:pure_charged_quartz_fragment_base": {
+    "sound": "amethyst_block"
+  },
+  "cosmos:pyroclastic_stone": {
+    "sound": "stone"
+  },
+  "cosmos:raw_nickel_block": {
+    "sound": "stone"
+  },
+  "cosmos:red_snow": {
+    "sound": "snow"
+  },
+  "cosmos:redrock": {
+    "sound": "stone"
+  },
+  "cosmos:redstone_powder": {
+    "sound": "sand"
+  },
+  "cosmos:redstone_rich_martian_cobblestone": {
+    "sound": "stone"
+  },
+  "cosmos:riveted_steel_block": {
+    "sound": "copper"
+  },
+  "cosmos:rubitite": {
+    "sound": "stone"
+  },
+  "cosmos:rust_shale": {
+    "sound": "stone"
+  },
+  "cosmos:rusted_tuff": {
+    "sound": "stone"
+  },
+  "cosmos:scorched_dust": {
+    "sound": "sand"
+  },
+  "cosmos:scorched_stone": {
+    "sound": "stone"
+  },
+  "cosmos:seared_stone": {
+    "sound": "stone"
+  },
+  "cosmos:shattered_basalt_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:shattered_basalt_tiles": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:slagslate": {
+    "sound": "deepslate"
+  },
+  "cosmos:slagslate_bricks": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:slagslate_iron_ore": {
+    "sound": "deepslate"
+  },
+  "cosmos:slagslate_nickel_ore": {
+    "sound": "deepslate"
+  },
+  "cosmos:slagslate_tiles": {
+    "sound": "deepslate_bricks"
+  },
+  "cosmos:slagslate_titanium_ore": {
+    "sound": "deepslate"
+  },
+  "cosmos:sleet_ice": {
+    "sound": "glass"
+  },
+  "cosmos:smooth_volcanic_sandstone": {
+    "sound": "stone"
+  },
+  "cosmos:soft_ice": {
+    "sound": "glass"
+  },
+  "cosmos:soft_ice_bricks": {
+    "sound": "glass"
+  },
+  "cosmos:steel_block": {
+    "sound": "copper"
+  },
+  "cosmos:steel_scaffolding": {
+    "sound": "copper"
+  },
+  "cosmos:umber_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:umber_basalt_bricks": {
+    "sound": "basalt"
+  },
+  "cosmos:umber_basalt_pillar": {
+    "sound": "basalt"
+  },
+  "cosmos:umber_iron_ore": {
+    "sound": "basalt"
+  },
+  "cosmos:umber_nickel_ore": {
+    "sound": "basalt"
+  },
+  "cosmos:umber_titanium_ore": {
+    "sound": "basalt"
+  },
+  "cosmos:venusian_basalt": {
+    "sound": "basalt"
+  },
+  "cosmos:venusian_basalt_bricks": {
+    "sound": "mud_bricks"
+  },
+  "cosmos:venusian_basalt_pillar": {
+    "sound": "basalt"
+  },
+  "cosmos:volcanic_sand": {
+    "sound": "sand"
+  },
+  "cosmos:volcanic_sandstone": {
+    "sound": "stone"
+  },
+  "cosmos:weathered_hematite": {
+    "sound": "stone"
+  }
+}
